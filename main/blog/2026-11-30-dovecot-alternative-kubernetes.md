@@ -15,7 +15,7 @@ Dovecot is the best-known open-source IMAP server, and for one server it needs n
 
 YariloMail is an open-source mail server written in Go for that case. It keeps the mailbox formats and the configuration vocabulary an administrator already knows, and it is laid out for Kubernetes from the start. This post says what that means in practice, and lists just as plainly what it does not cover yet.
 
-![The YariloMail sun and a blue ship's wheel, standing for Kubernetes, drinking tea from a samovar at a small table](/blog/yarilo-kubernetes-tea.svg)
+![YariloMail, an open-source mail server, and Kubernetes having tea: the YariloMail sun and a blue ship's wheel at a table with a samovar](/blog/yarilo-kubernetes-tea.svg)
 
 ## What stays the same
 

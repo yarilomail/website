@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -40 1200 640" width="1200" height="640" role="img" aria-labelledby="t">
+<title id="t">JMAP and the other mail protocols in the YariloMail house</title>
+<rect y="-40" width="1200" height="640" fill="#faf6ee"/>
+<ellipse cx="670" cy="514" rx="500" ry="22" fill="#f1e4cc"/>
+<rect x="880" y="14" width="54" height="110" fill="#f1e4cc" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="920" cy="-6" r="12" fill="#ffffff" stroke="#1e293b" stroke-width="4" opacity=".7"/>
+<circle cx="944" cy="-22" r="8" fill="#ffffff" stroke="#1e293b" stroke-width="4" opacity=".7"/>
+<rect x="300" y="150" width="740" height="354" fill="#fffdf8" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256 160 L670 -24 L1084 160 Z" fill="#e0701a" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<svg x="604" y="16" width="132" height="132" viewBox="0 0 200 200">
+<defs>
+
+  <!-- Flame rays: golden at base → fiery red at tips -->
+  <radialGradient id="flG" cx="100" cy="100" r="100" gradientUnits="userSpaceOnUse">
+    <stop offset="76%" stop-color="#fde047"/>
+    <stop offset="90%" stop-color="#f97316"/>
+    <stop offset="100%" stop-color="#c2410c"/>
+  </radialGradient>
+
+  <!-- Inner disk: deep warm dark (gold symbol pops against it) -->
+  <radialGradient id="dkBg" cx="40%" cy="35%" r="65%">
+    <stop offset="0%" stop-color="#3b0d02"/>
+    <stop offset="100%" stop-color="#78350f"/>
+  </radialGradient>
+
+  <!-- Kolovrat arms: bright gold center → warm amber outer -->
+  <radialGradient id="armG" cx="100" cy="100" r="74" gradientUnits="userSpaceOnUse">
+    <stop offset="0%"   stop-color="#fef9c3"/>
+    <stop offset="25%"  stop-color="#fef08a"/>
+    <stop offset="70%"  stop-color="#fbbf24"/>
+    <stop offset="100%" stop-color="#f59e0b"/>
+  </radialGradient>
+
+  <!-- Central sun disc -->
+  <radialGradient id="ctrG" cx="36%" cy="33%" r="65%">
+    <stop offset="0%"   stop-color="#ffffff"/>
+    <stop offset="35%"  stop-color="#fef08a"/>
+    <stop offset="100%" stop-color="#fbbf24"/>
+  </radialGradient>
+
+  <!-- Flame ray at 12 o'clock: tip r=99, base r≈79 -->
+  <path id="fl" fill="url(#flG)"
+    d="M 100,1 C 87,5 82,14 90,20 L 100,18 L 110,20 C 118,14 113,5 100,1 Z"/>
+
+  <!-- Kolovrat arm at 0° (up, clockwise hook = right), width 22px -->
+  <!-- arm top y=32 (r=68), hook to x=125 (r≈72), hook height 22px -->
+  <path id="arm" fill="url(#armG)"
+    d="M 89,100 L 89,32 L 125,32 L 125,54 L 111,54 L 111,100 Z"/>
+
+</defs>
+
+<!-- Warm cream background -->
+<circle cx="100" cy="100" r="100" fill="#fffbeb"/>
+
+<!-- 16 flame rays at 22.5° spacing -->
+<use href="#fl" transform="rotate(0,100,100)"/>
+<use href="#fl" transform="rotate(22.5,100,100)"/>
+<use href="#fl" transform="rotate(45,100,100)"/>
+<use href="#fl" transform="rotate(67.5,100,100)"/>
+<use href="#fl" transform="rotate(90,100,100)"/>
+<use href="#fl" transform="rotate(112.5,100,100)"/>
+<use href="#fl" transform="rotate(135,100,100)"/>
+<use href="#fl" transform="rotate(157.5,100,100)"/>
+<use href="#fl" transform="rotate(180,100,100)"/>
+<use href="#fl" transform="rotate(202.5,100,100)"/>
+<use href="#fl" transform="rotate(225,100,100)"/>
+<use href="#fl" transform="rotate(247.5,100,100)"/>
+<use href="#fl" transform="rotate(270,100,100)"/>
+<use href="#fl" transform="rotate(292.5,100,100)"/>
+<use href="#fl" transform="rotate(315,100,100)"/>
+<use href="#fl" transform="rotate(337.5,100,100)"/>
+
+<!-- Main disk: dark interior, bold orange border -->
+<circle cx="100" cy="100" r="74" fill="url(#dkBg)" stroke="#ea580c" stroke-width="5"/>
+
+<!-- Inner accent ring -->
+<circle cx="100" cy="100" r="68" fill="none" stroke="#f97316" stroke-width="1" opacity="0.5"/>
+
+<!-- 8-arm clockwise kolovrat -->
+<use href="#arm" transform="rotate(0,100,100)"/>
+<use href="#arm" transform="rotate(45,100,100)"/>
+<use href="#arm" transform="rotate(90,100,100)"/>
+<use href="#arm" transform="rotate(135,100,100)"/>
+<use href="#arm" transform="rotate(180,100,100)"/>
+<use href="#arm" transform="rotate(225,100,100)"/>
+<use href="#arm" transform="rotate(270,100,100)"/>
+<use href="#arm" transform="rotate(315,100,100)"/>
+
+<!-- Central sun disc (covers arm origins) -->
+<circle cx="100" cy="100" r="14" fill="url(#ctrG)"/>
+<circle cx="100" cy="100" r="14" fill="none" stroke="#f97316" stroke-width="1.5"/>
+
+</svg>
+<circle cx="665.5" cy="80" r="2.5" fill="#1e293b"/><circle cx="674.5" cy="80" r="2.5" fill="#1e293b"/><path d="M664.5 87 q5.5 4.5 11 0" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="352" y="192" width="150" height="120" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 310 V244 a18 18 0 0 1 18 -18 h78 a18 18 0 0 1 18 18 V310 Z" fill="#326ce5" stroke="#1e293b" stroke-width="4" stroke-linejoin="round"/>
+<text x="427" y="262" text-anchor="middle" textLength="88" lengthAdjust="spacingAndGlyphs" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" font-weight="700" font-size="29" fill="#ffffff">IMAP</text>
+<circle cx="417" cy="280" r="3.6" fill="#ffffff"/><circle cx="437" cy="280" r="3.6" fill="#ffffff"/><path d="M417 290 q10 8 20 0" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+<rect x="340" y="308" width="174" height="14" rx="6" fill="#f1e4cc" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="838" y="192" width="150" height="120" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M856 310 V244 a18 18 0 0 1 18 -18 h78 a18 18 0 0 1 18 18 V310 Z" fill="#7c3aed" stroke="#1e293b" stroke-width="4" stroke-linejoin="round"/>
+<text x="913" y="262" text-anchor="middle" textLength="88" lengthAdjust="spacingAndGlyphs" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" font-weight="700" font-size="29" fill="#ffffff">POP3</text>
+<circle cx="903" cy="280" r="3.6" fill="#ffffff"/><circle cx="923" cy="280" r="3.6" fill="#ffffff"/><path d="M903 290 q10 8 20 0" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+<rect x="826" y="308" width="174" height="14" rx="6" fill="#f1e4cc" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="352" y="352" width="150" height="120" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370 470 V404 a18 18 0 0 1 18 -18 h78 a18 18 0 0 1 18 18 V470 Z" fill="#15803d" stroke="#1e293b" stroke-width="4" stroke-linejoin="round"/>
+<text x="427" y="422" text-anchor="middle" textLength="88" lengthAdjust="spacingAndGlyphs" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" font-weight="700" font-size="29" fill="#ffffff">LMTP</text>
+<circle cx="417" cy="440" r="3.6" fill="#ffffff"/><circle cx="437" cy="440" r="3.6" fill="#ffffff"/><path d="M417 450 q10 8 20 0" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+<rect x="340" y="468" width="174" height="14" rx="6" fill="#f1e4cc" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="838" y="352" width="150" height="120" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M856 470 V404 a18 18 0 0 1 18 -18 h78 a18 18 0 0 1 18 18 V470 Z" fill="#be185d" stroke="#1e293b" stroke-width="4" stroke-linejoin="round"/>
+<text x="913" y="422" text-anchor="middle" textLength="88" lengthAdjust="spacingAndGlyphs" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" font-weight="700" font-size="29" fill="#ffffff">Sieve</text>
+<circle cx="903" cy="440" r="3.6" fill="#ffffff"/><circle cx="923" cy="440" r="3.6" fill="#ffffff"/><path d="M903 450 q10 8 20 0" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+<rect x="826" y="468" width="174" height="14" rx="6" fill="#f1e4cc" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M596 500 V342 a74 74 0 0 1 148 0 V500 Z" fill="#6b4423" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M596 338 L558 356 V512 L596 500 Z" fill="#f5c26b" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="570" cy="436" r="5" fill="#e0701a" stroke="#1e293b" stroke-width="3"/>
+<rect x="570" y="498" width="200" height="16" rx="6" fill="#f1e4cc" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M640 452 L640 482" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632 480 h30 a9 9 0 0 1 0 18 h-34 a9 9 0 0 1 -9 -9 v-9 z" fill="#0d9488" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M700 452 L700 482" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M692 480 h30 a9 9 0 0 1 0 18 h-34 a9 9 0 0 1 -9 -9 v-9 z" fill="#0d9488" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M756 398 q30 4 40 36" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(8 804 452)"><rect x="774" y="432" width="60" height="42" rx="5" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M776 436 l28 20 l28 -20" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="585" y="332" width="170" height="124" rx="26" fill="#0d9488" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="670" y="390" text-anchor="middle" textLength="128" lengthAdjust="spacingAndGlyphs" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" font-weight="700" font-size="46" fill="#ffffff">JMAP</text>
+<circle cx="656" cy="414" r="4.5" fill="#ffffff"/><circle cx="684" cy="414" r="4.5" fill="#ffffff"/><path d="M656 428 q14 11 28 0" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+<path d="M585 376 q-36 -4 -40 -48" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="545" cy="322" r="10" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M522 318 q-8 -10 -2 -22" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+<path d="M566 306 q8 -10 2 -22" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+</svg>

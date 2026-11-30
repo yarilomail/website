@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t">
-<title id="t">The YariloMail sun and a blue ship's wheel having tea at a small table</title>
+<title id="t">The YariloMail sun and a blue ship's wheel having tea from a samovar at a small table</title>
 <rect width="1200" height="600" fill="#faf6ee"/>
 <ellipse cx="600" cy="548" rx="470" ry="22" fill="#f1e4cc"/>
 <path d="M242 452 L222 546 M358 452 L378 546" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -17,12 +17,22 @@
 <path d="M600 372 L600 528" fill="none" stroke="#1e293b" stroke-width="9" stroke-linecap="round"/>
 <path d="M520 540 Q600 512 680 540" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="418" y="352" width="364" height="26" rx="13" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M652 312 q34 -4 36 -34" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M548 286 a26 26 0 1 0 0 46" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M546 352 q-14 -92 54 -92 q68 0 54 92 z" fill="#e0701a" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M572 262 h56" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="600" cy="250" r="9" fill="#e0701a" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="676" cy="350" rx="40" ry="8" fill="#f1e4cc" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="664" cy="338" r="11" fill="#f5c26b" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="688" cy="336" r="11" fill="#f5c26b" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="570" y="338" width="60" height="14" rx="4" fill="#f5c26b" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M586 338 l4 -14 h20 l4 14 z" fill="#f5c26b" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M552 276 q-30 2 -26 26 q4 16 30 10" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M648 276 q30 2 26 26 q-4 16 -30 10" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M552 258 q-8 46 34 68 h28 q42 -22 34 -68 z" fill="#e0701a" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M570 272 q-2 24 14 40" fill="none" stroke="#faf6ee" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<rect x="546" y="246" width="108" height="14" rx="7" fill="#f5c26b" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M600 300 v14 h22 v10" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M592 296 h16" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M584 246 l4 -22 h24 l4 22 z" fill="#f5c26b" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620 204 q16 -2 18 -16" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M580 196 a11 11 0 1 0 0 18" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M578 224 q-8 -40 22 -40 q30 0 22 40 z" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="600" cy="178" r="6" fill="#e0701a" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M644 174 q-10 -12 0 -24 q10 -12 0 -24" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+<ellipse cx="694" cy="350" rx="36" ry="8" fill="#f1e4cc" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="684" cy="338" r="11" fill="#f5c26b" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="706" cy="336" r="11" fill="#f5c26b" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <svg x="170" y="150" width="260" height="260" viewBox="0 0 200 200">
 <defs>
 
@@ -131,5 +141,5 @@
 <path d="M702 229 q-20 2 -4 22" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M717 210 q-8 -10 0 -20 q8 -10 0 -20" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" opacity=".55"/>
 <path d="M735 210 q-8 -10 0 -20 q8 -10 0 -20" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" opacity=".55"/>
-<path d="M808 338 q-30 22 -62 8" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="744" cy="345" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M808 338 q-24 20 -50 8" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="756" cy="345" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

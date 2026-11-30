@@ -15,6 +15,8 @@ JMAP is easy to try: one HTTPS endpoint, JSON in, JSON out. Running it for real 
 
 This post goes through how YariloMail answers them. Every setting named here is described on the [JMAP page](https://doc.yarilomail.org/latest/protocols/jmap.html) of the documentation.
 
+![JMAP and the other mail protocols in the YariloMail house](/blog/jmap-yarilomail-house.svg)
+
 ## Two processes, not one
 
 JMAP is served by two binaries with different jobs:

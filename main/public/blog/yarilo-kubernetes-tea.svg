@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -40 1200 640" width="1200" height="640" role="img" aria-labelledby="t">
-<title id="t">YariloMail mail server and Kubernetes having tea: the YariloMail sun and a blue ship's wheel at a table with a samovar</title>
+<title id="t">YariloMail and Kubernetes teamwork: the mail server and the cluster share a samovar</title>
 <rect y="-40" width="1200" height="640" fill="#faf6ee"/>
 <ellipse cx="600" cy="548" rx="470" ry="22" fill="#f1e4cc"/>
 <path d="M242 452 L222 546 M358 452 L378 546" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>

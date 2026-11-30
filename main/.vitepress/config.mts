@@ -248,7 +248,7 @@ export default defineConfig({
 
   themeConfig: {
     nav: [
-      { text: 'Documentation', link: 'https://doc.yarilomail.org/' },
+      { text: 'Documentation', link: 'https://doc.yarilomail.org/latest/' },
       { text: 'Blog', link: '/blog/' },
       { text: 'Releases', link: 'https://github.com/yarilomail/yarilo/releases' },
       { text: 'Support', link: '/support.html' },

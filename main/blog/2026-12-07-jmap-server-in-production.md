@@ -1,15 +1,15 @@
 ---
-date: 10 Dec 2026
-title: "JMAP in production: push, limits and the proxy in front"
-link: /blog/2026-12-10-jmap-server-in-production.html
-image: /blog/2026-12-10-jmap-server-in-production.png
-imageAlt: "Card: JMAP in production: push, limits and the proxy in front"
+date: 7 Dec 2026
+title: "JMAP server in production: push, limits, proxies"
+link: /blog/2026-12-07-jmap-server-in-production.html
+image: /blog/2026-12-07-jmap-server-in-production.png
+imageAlt: "Card: JMAP server in production: push, limits, proxies"
 description: "Running a JMAP server in production with YariloMail: two processes, the limits a client reads, push over EventSource and WebSocket, and the proxy in front."
 ---
 
-# JMAP in production: push, limits and the proxy in front
+# JMAP server in production: push, limits, proxies
 
-*10 December 2026*
+*7 December 2026*
 
 JMAP is easy to try: one HTTPS endpoint, JSON in, JSON out. Running it for real users raises the questions the protocol leaves to the server: who is allowed to assert a user, what a request may cost, what happens to push when a connection drops, and what a proxy in front does to a stream that stays silent for minutes.
 

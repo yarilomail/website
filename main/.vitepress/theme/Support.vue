@@ -26,7 +26,7 @@
         <h2 class="type-h2">Documentation</h2>
         <p class="type-body">
           Configuration guides and protocol reference are published in the
-          <a href="https://doc.yarilomail.org/" class="underline hover:text-brand" rel="noopener" target="_blank">project documentation</a>.
+          <a href="https://doc.yarilomail.org/latest/" class="underline hover:text-brand" rel="noopener" target="_blank">project documentation</a>.
         </p>
       </div>
     </div>

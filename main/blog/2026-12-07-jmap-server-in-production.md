@@ -47,7 +47,6 @@ A JMAP client batches against the limits the server publishes, so every limit is
 | `jmap_max_size_upload` | 40M | one blob upload |
 | `jmap_max_calls_in_request` | 16 | method calls in one batch |
 | `jmap_max_objects_in_get`, `jmap_max_objects_in_set` | 500 | objects in one `/get` or `/set` |
-| `jmap_max_concurrent_requests` | 10 | simultaneous API calls per session |
 | `jmap_query_max_limit` | 256 | ids returned by one query |
 
 Three things about how they are enforced matter in operation:
@@ -134,6 +133,6 @@ curl -s -u alice@example.com -H 'Content-Type: application/json' \
   https://mail.example.com/jmap/api/
 ```
 
-The first shows that the login layer answers and what it accepts. The second shows `jmap_base_url` in every URL of the session: if it carries a pod address or the wrong name, no client gets further. The third proves the hop to the backend, since a backend that does not trust the login layer answers `403` here.
+The first shows that the login layer answers and what it accepts. The second proves the hop to the backend, which serves the session itself: a backend that does not trust the login layer answers `403` already here. It also shows `jmap_base_url` in every URL of the session: if it carries a pod address or the wrong name, no client gets further. The third proves that a method call is carried out.
 
 The trust between the two processes, the client address and the idle timeout are all on that outside path, and none of them shows from inside the cluster. The project's own per-rollout gate runs the same path and more, from a checkout of the source; see [Testing](https://doc.yarilomail.org/latest/operations/testing.html).

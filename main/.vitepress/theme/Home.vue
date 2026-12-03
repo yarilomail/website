@@ -1,5 +1,67 @@
 <script setup lang="ts">
 import News from '../components/News.vue'
+
+const DOCS = 'https://doc.yarilomail.org/latest'
+
+// The documentation's main pages, grouped as its own sidebar groups them.
+const docs = [
+  {
+    title: 'Installation',
+    links: [
+      { text: 'Kubernetes with Helm', href: `${DOCS}/installation/` },
+      { text: 'Docker Compose', href: `${DOCS}/installation/docker_compose.html` },
+      { text: 'One host without Kubernetes', href: `${DOCS}/installation/single_host.html` },
+      { text: 'DNS records for mail', href: `${DOCS}/installation/dns.html` },
+      { text: 'Migrating a mail store', href: `${DOCS}/installation/migration.html` },
+    ],
+  },
+  {
+    title: 'Protocols',
+    links: [
+      { text: 'IMAP', href: `${DOCS}/protocols/imap.html` },
+      { text: 'JMAP', href: `${DOCS}/protocols/jmap.html` },
+      { text: 'POP3', href: `${DOCS}/protocols/pop3.html` },
+      { text: 'SMTP submission', href: `${DOCS}/protocols/submission.html` },
+      { text: 'LMTP delivery', href: `${DOCS}/protocols/lmtp.html` },
+    ],
+  },
+  {
+    title: 'Authentication',
+    links: [
+      { text: 'Password databases and schemes', href: `${DOCS}/auth/` },
+      { text: 'OAuth2', href: `${DOCS}/auth/oauth2.html` },
+      { text: 'SCRAM-SHA-256', href: `${DOCS}/auth/scram.html` },
+      { text: 'Brute-force login backoff', href: `${DOCS}/auth/penalty.html` },
+    ],
+  },
+  {
+    title: 'Storage',
+    links: [
+      { text: 'maildir, sdbox and mdbox', href: `${DOCS}/storage/` },
+      { text: 'Quota', href: `${DOCS}/storage/quota.html` },
+      { text: 'Shared mailboxes', href: `${DOCS}/storage/owner_shared_ns.html` },
+      { text: 'Mail encryption at rest', href: `${DOCS}/storage/mail_encryption.html` },
+    ],
+  },
+  {
+    title: 'Mail features',
+    links: [
+      { text: 'Full-text search', href: `${DOCS}/features/fts.html` },
+      { text: 'Sieve and ManageSieve', href: `${DOCS}/features/sieve.html` },
+      { text: 'Virtual mailboxes', href: `${DOCS}/features/virtual.html` },
+      { text: 'DKIM signing', href: `${DOCS}/relay/dkim_milter.html` },
+    ],
+  },
+  {
+    title: 'Reference',
+    links: [
+      { text: 'All settings', href: `${DOCS}/reference/settings.html` },
+      { text: 'Supported RFCs', href: `${DOCS}/reference/rfcs.html` },
+      { text: 'Architecture', href: `${DOCS}/architecture/` },
+      { text: 'Administration CLI', href: `${DOCS}/operations/yarilo_admin.html` },
+    ],
+  },
+]
 </script>
 
 <template>
@@ -45,6 +107,29 @@ import News from '../components/News.vue'
   <!-- News -->
   <section>
     <News />
+  </section>
+
+  <hr class="my-12 border-t border-gray-200 w-full" />
+
+  <!-- Documentation -->
+  <section class="max-w-8xl mx-auto w-full">
+    <h2 class="type-h2 mb-3">Documentation</h2>
+    <p class="type-body mb-8">
+      Installation guides, protocol configuration and the settings reference
+      are in the
+      <a :href="`${DOCS}/`" class="underline hover:text-brand" rel="noopener" target="_blank">YariloMail documentation</a>.
+    </p>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-x-12 gap-y-10">
+      <div v-for="group in docs" :key="group.title" class="space-y-2">
+        <h3 class="type-h3 text-brand">{{ group.title }}</h3>
+        <ul class="type-body flex flex-col gap-1">
+          <li v-for="link in group.links" :key="link.href">
+            <a :href="link.href" class="underline hover:text-brand" rel="noopener" target="_blank">{{ link.text }}</a>
+          </li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <hr class="my-12 border-t border-gray-200 w-full" />

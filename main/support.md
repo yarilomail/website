@@ -1,5 +1,5 @@
 ---
-description: "Get help with YariloMail, a community-driven open-source mail server: issue tracker on GitHub, documentation and security reporting."
+description: "Get help with YariloMail, an open-source mail server: where the documentation answers common problems and what to put in a bug report on GitHub."
 title: "Support and community help"
 support: true
 ---

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
 import { withBase } from 'vitepress'
+import { linkRel } from '../data/links.mts'
 
 const newsPages = import.meta.glob('../../news/*.md', { eager: true })
 
@@ -47,7 +48,7 @@ const next = () => { page.value = (page.value + 1) % pageCount.value }
             v-for="(item, i) in visible"
             :key="page + '-' + i"
             :href="item.link.startsWith('http') ? item.link : withBase(item.link)"
-            :rel="item.link.startsWith('http') ? 'noopener' : undefined"
+            :rel="linkRel(item.link)"
             :target="item.link.startsWith('http') ? '_blank' : undefined"
             class="flex flex-col justify-start gap-1 rounded border border-gray-200 hover:border-brand px-4 py-3 transition-colors overflow-hidden"
           >

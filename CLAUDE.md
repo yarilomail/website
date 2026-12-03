@@ -63,6 +63,12 @@ Every page:
   and indexed under `.html`;
 - gives every image alt text that says what it shows.
 
+A link out of yarilomail.org is closed to indexing with `rel="nofollow"`; a
+link to this site or to the documentation at doc.yarilomail.org is not. In
+Markdown that is done by the renderer; a component takes the value from
+`linkRel()` in `main/.vitepress/data/links.mts` or, for a fixed external
+address, writes `rel="nofollow noopener noreferrer"`.
+
 A published page's URL is permanent: a renamed page loses its place in
 search and breaks every link to it.
 
@@ -221,11 +227,12 @@ Every PR builds the site and runs:
 | `scripts/check-meta.mjs` | a title lacks the ` \| YariloMail` suffix or repeats another page's; a description is outside 120 to 160 characters or repeats another page's; a `keywords` tag appears |
 | `scripts/check-urls.mjs` | a link to a page of this site has no `.html` |
 | `scripts/check-h1.mjs` | a page does not have exactly one `<h1>` |
+| `scripts/check-nofollow.mjs` | a link out of yarilomail.org has no `rel="nofollow"`, or a link to the site or its documentation has it |
 
 Run them before a commit:
 
 ```sh
 npm run -w main test
 npm run -w main docs:build
-for c in check-titles check-meta check-urls check-h1; do node scripts/$c.mjs main/.vitepress/dist; done
+for c in check-titles check-meta check-urls check-h1 check-nofollow; do node scripts/$c.mjs main/.vitepress/dist; done
 ```

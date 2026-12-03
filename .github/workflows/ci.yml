@@ -36,3 +36,5 @@ jobs:
       run: node scripts/check-urls.mjs main/.vitepress/dist
     - name: Check every page has one h1
       run: node scripts/check-h1.mjs main/.vitepress/dist
+    - name: External links are nofollow
+      run: node scripts/check-nofollow.mjs main/.vitepress/dist

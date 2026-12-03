@@ -4,6 +4,7 @@ import { join } from 'node:path'
 
 import UnoCSS from 'unocss/vite'
 import unoConfig from './unocss.config.mts'
+import { linkRel } from './data/links.mts'
 
 const hostname = 'https://yarilomail.org'
 // Site-wide fallback; every page sets its own `description` in frontmatter.
@@ -138,6 +139,19 @@ export default defineConfig({
   lang: 'en-US',
   base: '/',
   metaChunk: true,
+
+  // Runs after the built-in link rule, so the rel it writes is the final one.
+  markdown: {
+    config: (md) => {
+      const builtin = md.renderer.rules.link_open!
+      md.renderer.rules.link_open = (tokens, idx, options, env, self) => {
+        builtin(tokens, idx, options, env, self)
+        const rel = linkRel(tokens[idx].attrGet('href') ?? '')
+        if (rel) tokens[idx].attrSet('rel', rel)
+        return self.renderToken(tokens, idx, options)
+      }
+    },
+  },
   // lastUpdated is intentionally off: it shells out to `git`, which is not
   // present in the Docker build stage (no git binary, .git not in context).
 

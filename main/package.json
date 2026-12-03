@@ -17,7 +17,7 @@
     "docs:dev": "vitepress dev .",
     "docs:build": "vitepress build .",
     "docs:preview": "vitepress preview .",
-    "test": "node --test .vitepress/data/advisories.test.mts"
+    "test": "node --test .vitepress/data/advisories.test.mts .vitepress/data/links.test.mts"
   },
   "devDependencies": {
     "@iconify-json/heroicons": "^1.2.3",
@@ -26,6 +26,6 @@
     "lightningcss": "^1.33.0",
     "unocss": "^66.13.0",
     "vitepress": "^1.6.4",
-    "vue": "^3.5.45"
+    "vue": "^3.5.46"
   }
 }

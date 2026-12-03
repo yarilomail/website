@@ -98,7 +98,7 @@ const topics = [
       <div class="flex flex-col gap-3">
         <h2 class="type-h2">Upgrade before reporting</h2>
         <p class="type-body">
-          Fixes go into the latest release of the current stable line, 2.4.x.
+          Fixes go into the latest release of the current stable line.
           Upgrade to the
           <a href="https://github.com/yarilomail/yarilo/releases" class="underline hover:text-brand" rel="nofollow noopener noreferrer" target="_blank">latest release</a>
           and check that the problem is still there. What each release changed

@@ -55,7 +55,7 @@ const nav = (theme.value.nav as NavItem[]) || []
     </div>
 
     <footer class="mt-auto w-full py-6 text-center text-sm text-gray-500 border-t border-gray-200">
-      &copy; YariloMail &middot; open-source mail server &middot;
+      &copy; 2026 YariloMail &middot; open-source mail server &middot;
       <a class="underline hover:text-brand" href="https://github.com/yarilomail/website" rel="nofollow noopener noreferrer" target="_blank">source</a>
     </footer>
   </div>

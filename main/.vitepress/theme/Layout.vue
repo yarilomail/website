@@ -2,6 +2,7 @@
 import { useData, withBase } from 'vitepress'
 import Home from './Home.vue'
 import Support from './Support.vue'
+import { linkRel } from '../data/links.mts'
 
 interface NavItem {
   text: string
@@ -33,7 +34,7 @@ const nav = (theme.value.nav as NavItem[]) || []
               v-for="item in nav"
               :key="item.link"
               :target="item.link.startsWith('http') ? '_blank' : ''"
-              :rel="item.link.startsWith('http') ? 'noopener' : ''"
+              :rel="linkRel(item.link)"
               :href="item.link.startsWith('http') ? item.link : withBase(item.link)"
               class="text-gray-700 hover:text-brand text-base transition-colors"
             >
@@ -55,7 +56,7 @@ const nav = (theme.value.nav as NavItem[]) || []
 
     <footer class="mt-auto w-full py-6 text-center text-sm text-gray-500 border-t border-gray-200">
       &copy; YariloMail &middot; open-source mail server &middot;
-      <a class="underline hover:text-brand" href="https://github.com/yarilomail/website" rel="noopener" target="_blank">source</a>
+      <a class="underline hover:text-brand" href="https://github.com/yarilomail/website" rel="nofollow noopener noreferrer" target="_blank">source</a>
     </footer>
   </div>
 </template>

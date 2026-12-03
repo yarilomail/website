@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
 import data from '../data/advisories.json'
+import { linkRel } from '../data/links.mts'
 import { filterAdvisories, severities, type Advisory, type Severity } from '../data/advisories.mts'
 
 const advisories = data as Advisory[]
@@ -64,7 +65,7 @@ const badge: Record<Severity, string> = {
         <tbody>
           <tr v-for="a in shown" :key="a.id" class="border-b border-gray-200 align-top">
             <td class="py-2 pr-4 whitespace-nowrap">
-              <a :href="a.link" class="underline hover:text-brand" rel="noopener" target="_blank">{{ a.id }}</a>
+              <a :href="a.link" class="underline hover:text-brand" :rel="linkRel(a.link)" target="_blank">{{ a.id }}</a>
             </td>
             <td class="py-2 pr-4 whitespace-nowrap">{{ a.date }}</td>
             <td class="py-2 pr-4">

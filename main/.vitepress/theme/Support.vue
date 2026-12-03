@@ -100,7 +100,7 @@ const topics = [
         <p class="type-body">
           Fixes go into the latest release of the current stable line, 2.4.x.
           Upgrade to the
-          <a href="https://github.com/yarilomail/yarilo/releases" class="underline hover:text-brand" rel="noopener" target="_blank">latest release</a>
+          <a href="https://github.com/yarilomail/yarilo/releases" class="underline hover:text-brand" rel="nofollow noopener noreferrer" target="_blank">latest release</a>
           and check that the problem is still there. What each release changed
           is in the <a href="/" class="underline hover:text-brand">news</a>.
         </p>
@@ -113,7 +113,7 @@ const topics = [
         <h2 class="type-h2">Report a bug or request a feature</h2>
         <p class="type-body">
           Bugs and feature requests go to the
-          <a href="https://github.com/yarilomail/yarilo/issues" class="underline hover:text-brand" rel="noopener" target="_blank">issue tracker on GitHub</a>.
+          <a href="https://github.com/yarilomail/yarilo/issues" class="underline hover:text-brand" rel="nofollow noopener noreferrer" target="_blank">issue tracker on GitHub</a>.
           Search it first: the problem may already be reported. A report that
           can be acted on has:
         </p>

@@ -22,7 +22,13 @@ const organization = {
   alternateName: 'Yarilo',
   url: `${hostname}/`,
   logo: `${hostname}/apple-touch-icon.png`,
-  sameAs: ['https://github.com/yarilomail', 'https://github.com/yarilomail/yarilo'],
+  sameAs: [
+    'https://github.com/yarilomail',
+    'https://github.com/yarilomail/yarilo',
+    'https://x.com/yarilomail',
+    'https://www.facebook.com/yarilomail/',
+    'https://www.linkedin.com/company/yarilomail/',
+  ],
 }
 
 // Home page graph. softwareVersion is left out on purpose: it would go stale
@@ -123,6 +129,45 @@ function buildLlmsTxt(outDir: string) {
   writeFileSync(join(outDir, 'llms.txt'), text.join('\n') + '\n')
 }
 
+const xml = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+
+// RSS 2.0 feed of the news and blog posts together, newest first. Built from
+// the same page data as llms.txt, so a new post is in the feed without edits.
+function buildFeed(outDir: string) {
+  const posts = [...llmsPages.values()]
+    .filter((p) => p.kind && p.date)
+    .sort((a, b) => b.date!.localeCompare(a.date!))
+  const rfc822 = (iso: string) => new Date(`${iso}T00:00:00Z`).toUTCString()
+  const items = posts.map((p) =>
+    [
+      '    <item>',
+      `      <title>${xml(p.title)}</title>`,
+      `      <link>${p.url}</link>`,
+      `      <guid isPermaLink="true">${p.url}</guid>`,
+      `      <pubDate>${rfc822(p.date!)}</pubDate>`,
+      `      <category>${p.kind === 'blog' ? 'Blog' : 'News'}</category>`,
+      `      <description>${xml(p.desc)}</description>`,
+      '    </item>',
+    ].join('\n'),
+  )
+  const text = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+    '  <channel>',
+    '    <title>YariloMail: news and blog</title>',
+    `    <link>${hostname}/</link>`,
+    `    <description>${xml(description)}</description>`,
+    '    <language>en-us</language>',
+    ...(posts.length ? [`    <lastBuildDate>${rfc822(posts[0].date!)}</lastBuildDate>`] : []),
+    `    <atom:link href="${hostname}/feed.xml" rel="self" type="application/rss+xml"/>`,
+    ...items,
+    '  </channel>',
+    '</rss>',
+  ]
+  writeFileSync(join(outDir, 'feed.xml'), text.join('\n') + '\n')
+}
+
 // Post frontmatter dates read "11 Oct 2026"; schema.org wants ISO 8601.
 function isoDate(date: string): string | undefined {
   const ms = Date.parse(`${date} UTC`)
@@ -171,6 +216,7 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/favicon.ico', sizes: '48x48' }],
     ['link', { rel: 'apple-touch-icon', href: '/apple-touch-icon.png', sizes: '180x180' }],
     ['meta', { name: 'theme-color', content: '#e0701a' }],
+    ['link', { rel: 'alternate', type: 'application/rss+xml', title: 'YariloMail: news and blog', href: `${hostname}/feed.xml` }],
     ['meta', { property: 'og:site_name', content: 'YariloMail' }],
     // og:type, og:title, og:description, og:url and the image are per page:
     // see transformPageData.
@@ -258,6 +304,7 @@ export default defineConfig({
 
   buildEnd(siteConfig) {
     buildLlmsTxt(siteConfig.outDir)
+    buildFeed(siteConfig.outDir)
   },
 
   themeConfig: {

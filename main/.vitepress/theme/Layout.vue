@@ -12,6 +12,14 @@ interface NavItem {
 const { theme, frontmatter } = useData()
 
 const nav = (theme.value.nav as NavItem[]) || []
+
+// Footer icons: the project's own profiles, and the site's RSS feed.
+const social = [
+  { label: 'YariloMail on X', href: 'https://x.com/yarilomail', icon: 'i-ri-twitter-x-fill' },
+  { label: 'YariloMail on Facebook', href: 'https://www.facebook.com/yarilomail/', icon: 'i-ri-facebook-circle-fill' },
+  { label: 'YariloMail on LinkedIn', href: 'https://www.linkedin.com/company/yarilomail/', icon: 'i-ri-linkedin-box-fill' },
+  { label: 'RSS feed of news and blog posts', href: '/feed.xml', icon: 'i-ri-rss-fill' },
+]
 </script>
 
 <template>
@@ -55,6 +63,20 @@ const nav = (theme.value.nav as NavItem[]) || []
     </div>
 
     <footer class="mt-auto w-full py-6 text-center text-sm text-gray-500 border-t border-gray-200">
+      <div class="mb-4 flex items-center justify-center gap-3">
+        <a
+          v-for="s in social"
+          :key="s.href"
+          :href="s.href"
+          :rel="linkRel(s.href)"
+          :target="s.href.startsWith('http') ? '_blank' : undefined"
+          :aria-label="s.label"
+          :title="s.label"
+          class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#fdf0e6] text-brand hover:bg-brand hover:text-white transition-colors"
+        >
+          <span :class="s.icon" class="text-xl" aria-hidden="true" />
+        </a>
+      </div>
       &copy; 2026 YariloMail &middot; open-source mail server &middot;
       <a class="underline hover:text-brand" href="https://github.com/yarilomail/website" rel="nofollow noopener noreferrer" target="_blank">source</a>
     </footer>

@@ -63,7 +63,7 @@ const social = [
     </div>
 
     <footer class="mt-auto w-full py-6 text-center text-sm text-gray-500 border-t border-gray-200">
-      <div class="mb-3 flex items-center justify-center gap-5">
+      <div class="mb-4 flex items-center justify-center gap-3">
         <a
           v-for="s in social"
           :key="s.href"
@@ -72,9 +72,9 @@ const social = [
           :target="s.href.startsWith('http') ? '_blank' : undefined"
           :aria-label="s.label"
           :title="s.label"
-          class="text-gray-500 hover:text-brand transition-colors"
+          class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#fdf0e6] text-brand hover:bg-brand hover:text-white transition-colors"
         >
-          <span :class="s.icon" class="text-2xl" aria-hidden="true" />
+          <span :class="s.icon" class="text-xl" aria-hidden="true" />
         </a>
       </div>
       &copy; 2026 YariloMail &middot; open-source mail server &middot;

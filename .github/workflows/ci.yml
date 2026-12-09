@@ -38,3 +38,7 @@ jobs:
       run: node scripts/check-h1.mjs main/.vitepress/dist
     - name: External links are nofollow
       run: node scripts/check-nofollow.mjs main/.vitepress/dist
+    - name: RSS feed lists every post
+      run: node scripts/check-feed.mjs main/.vitepress/dist main
+    - name: Every icon has CSS
+      run: node scripts/check-icons.mjs main/.vitepress/dist main/.vitepress/theme main/.vitepress/components

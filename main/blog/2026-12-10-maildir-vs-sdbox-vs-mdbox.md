@@ -11,7 +11,7 @@ description: "Maildir, sdbox and mdbox compared for a self-hosted mail server: h
 
 *10 December 2026*
 
-A mail server keeps every message somewhere on disk, and the way it lays them out is the mailbox format. You pick it once, usually on day one, and live with it for years: it decides how many files the server keeps, what a backup looks like, what happens when a disk hiccups, and whether other tools can read the mail at all.
+A mail server keeps every message somewhere on disk, and the way it lays them out is the mailbox format, also called the mail storage format. You pick it once, usually on day one, and live with it for years: it decides how many files the server keeps, what a backup looks like, what happens when a disk hiccups, and whether other tools can read the mail at all.
 
 YariloMail supports three formats: **Maildir**, **sdbox** and **mdbox**. This post explains what each one is, where each one fits, and how to move from one to another. The settings and the repair procedures are on the [storage page](https://doc.yarilomail.org/latest/storage/) of the documentation.
 
@@ -55,7 +55,7 @@ The flip side is a lost folder index. Because the messages of all folders share 
 
 **Choose mdbox when** mailboxes are large, the number of files matters to your storage or your backups, and you are ready to schedule purges.
 
-## The three side by side
+## Maildir vs sdbox vs mdbox side by side
 
 | | Maildir | sdbox | mdbox |
 |:---|:---|:---|:---|
@@ -69,7 +69,7 @@ The flip side is a lost folder index. Because the messages of all folders share 
 
 Some things are the same in all three. [Encryption of mail at rest](https://doc.yarilomail.org/latest/storage/mail_encryption.html) works with every format. So does the `mail_fsync` setting, which decides what has reached the disk before the server confirms a delivery; its default syncs the message body, the one part of a mailbox that cannot be rebuilt.
 
-## Changing your mind later
+## Converting Maildir to mdbox or sdbox
 
 A format is not forever. `yarilo-migrate` reads a Maildir or dbox store and writes a new sdbox or mdbox store next to it, leaving the source alone:
 

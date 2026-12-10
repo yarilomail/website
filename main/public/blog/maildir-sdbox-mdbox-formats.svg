@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d">
+  <title id="t">Maildir, sdbox and mdbox mailbox formats on disk</title>
+  <desc id="d">Maildir keeps one file per message with flags in the file name, sdbox keeps one file per message with flags in the folder index, mdbox keeps many messages of all folders in a few large storage files linked through a map.</desc>
+  <rect width="1200" height="560" fill="#faf6ee"/>
+  <g font-family="IBM Plex Sans, Arial, sans-serif">
+    <!-- column frames -->
+    <g fill="#ffffff" stroke="#e5d9c6" stroke-width="2">
+      <rect x="30" y="30" width="360" height="500" rx="18"/>
+      <rect x="420" y="30" width="360" height="500" rx="18"/>
+      <rect x="810" y="30" width="360" height="500" rx="18"/>
+    </g>
+    <g font-size="34" font-weight="700" fill="#1f2933" text-anchor="middle">
+      <text x="210" y="84">Maildir</text>
+      <text x="600" y="84">sdbox</text>
+      <text x="990" y="84">mdbox</text>
+    </g>
+    <g font-size="19" fill="#6a7282" text-anchor="middle">
+      <text x="210" y="114">one file per message</text>
+      <text x="600" y="114">one file per message</text>
+      <text x="990" y="114">many messages per file</text>
+    </g>
+
+    <!-- Maildir: folder with files named with flags -->
+    <g>
+      <rect x="70" y="145" width="280" height="40" rx="8" fill="#fdf0e6" stroke="#e0701a" stroke-width="2"/>
+      <text x="90" y="172" font-size="18" font-weight="600" fill="#b8560f">INBOX / cur /</text>
+      <g font-family="IBM Plex Mono, Menlo, monospace" font-size="16" fill="#1f2933">
+        <g fill="#ffffff" stroke="#c9b9a2" stroke-width="1.5">
+          <rect x="90" y="205" width="240" height="40" rx="6"/>
+          <rect x="90" y="257" width="240" height="40" rx="6"/>
+          <rect x="90" y="309" width="240" height="40" rx="6"/>
+          <rect x="90" y="361" width="240" height="40" rx="6"/>
+        </g>
+        <text x="106" y="231">1733…:2,<tspan fill="#e0701a" font-weight="700">S</tspan></text>
+        <text x="106" y="283">1733…:2,<tspan fill="#e0701a" font-weight="700">RS</tspan></text>
+        <text x="106" y="335">1733…:2,</text>
+        <text x="106" y="387">1733…:2,<tspan fill="#e0701a" font-weight="700">FS</tspan></text>
+      </g>
+      <text x="210" y="450" font-size="19" fill="#364153" text-anchor="middle">flags in the file name</text>
+      <text x="210" y="478" font-size="19" fill="#364153" text-anchor="middle">other programs can write</text>
+    </g>
+
+    <!-- sdbox: folder files + index -->
+    <g>
+      <rect x="460" y="145" width="280" height="40" rx="8" fill="#fdf0e6" stroke="#e0701a" stroke-width="2"/>
+      <text x="480" y="172" font-size="18" font-weight="600" fill="#b8560f">INBOX /</text>
+      <g fill="#ffffff" stroke="#c9b9a2" stroke-width="1.5">
+        <rect x="480" y="205" width="110" height="40" rx="6"/>
+        <rect x="480" y="257" width="110" height="40" rx="6"/>
+        <rect x="480" y="309" width="110" height="40" rx="6"/>
+        <rect x="480" y="361" width="110" height="40" rx="6"/>
+      </g>
+      <g font-family="IBM Plex Mono, Menlo, monospace" font-size="16" fill="#1f2933">
+        <text x="498" y="231">u.1</text><text x="498" y="283">u.2</text><text x="498" y="335">u.3</text><text x="498" y="387">u.4</text>
+      </g>
+      <rect x="620" y="205" width="100" height="196" rx="8" fill="#1f2933"/>
+      <text x="670" y="292" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">index</text>
+      <text x="670" y="318" font-size="15" fill="#f3b27a" text-anchor="middle">flags, UIDs</text>
+      <text x="600" y="450" font-size="19" fill="#364153" text-anchor="middle">the index is in charge</text>
+      <text x="600" y="478" font-size="19" fill="#364153" text-anchor="middle">heals a lost file itself</text>
+    </g>
+
+    <!-- mdbox: folders with indexes -> map -> storage files -->
+    <g>
+      <g fill="#fdf0e6" stroke="#e0701a" stroke-width="2">
+        <rect x="840" y="145" width="140" height="40" rx="8"/>
+        <rect x="1000" y="145" width="140" height="40" rx="8"/>
+      </g>
+      <g font-size="17" font-weight="600" fill="#b8560f">
+        <text x="856" y="171">INBOX index</text>
+        <text x="1016" y="171">Sent index</text>
+      </g>
+      <rect x="900" y="215" width="180" height="40" rx="8" fill="#1f2933"/>
+      <text x="990" y="241" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">map</text>
+      <g stroke="#e0701a" stroke-width="3" fill="none">
+        <path d="M910 185 L960 215"/>
+        <path d="M1070 185 L1020 215"/>
+        <path d="M940 255 L900 285"/>
+        <path d="M1040 255 L1080 285"/>
+      </g>
+      <g fill="#ffffff" stroke="#c9b9a2" stroke-width="1.5">
+        <rect x="840" y="285" width="140" height="120" rx="8"/>
+        <rect x="1000" y="285" width="140" height="120" rx="8"/>
+      </g>
+      <g fill="#e0701a" opacity="0.8">
+        <rect x="855" y="300" width="110" height="18" rx="3"/>
+        <rect x="855" y="324" width="110" height="18" rx="3"/>
+        <rect x="855" y="348" width="110" height="18" rx="3"/>
+        <rect x="1015" y="300" width="110" height="18" rx="3"/>
+        <rect x="1015" y="324" width="110" height="18" rx="3"/>
+      </g>
+      <g fill="#d1d5dc">
+        <rect x="855" y="372" width="110" height="18" rx="3"/>
+        <rect x="1015" y="348" width="110" height="18" rx="3"/>
+      </g>
+      <g font-family="IBM Plex Mono, Menlo, monospace" font-size="16" fill="#1f2933" text-anchor="middle">
+        <text x="910" y="428">m.1</text><text x="1070" y="428">m.2</text>
+      </g>
+      <text x="990" y="462" font-size="19" fill="#364153" text-anchor="middle">grey = deleted, freed by purge</text>
+      <text x="990" y="490" font-size="19" fill="#364153" text-anchor="middle">copy adds a reference</text>
+    </g>
+  </g>
+</svg>

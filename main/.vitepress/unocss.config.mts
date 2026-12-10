@@ -4,7 +4,6 @@ import {
   presetIcons,
   presetWind4,
   presetTypography,
-  presetWebFonts,
   transformerDirectives,
 } from 'unocss'
 
@@ -63,14 +62,6 @@ export default defineConfig({
       extraProperties: {
         display: 'inline-block',
         'vertical-align': 'middle',
-      },
-    }),
-    presetWebFonts({
-      provider: 'bunny',
-      fonts: {
-        // Real faces for the UI weights so headings are not faux-bolded;
-        // Plex stops at 700, so font-extrabold renders with the 700 face.
-        sans: [{ name: 'IBM Plex Sans', weights: ['400', '500', '600', '700'] }],
       },
     }),
   ],

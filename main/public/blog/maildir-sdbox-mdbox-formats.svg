@@ -57,7 +57,7 @@
       <text x="670" y="292" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">index</text>
       <text x="670" y="318" font-size="15" fill="#f3b27a" text-anchor="middle">flags, UIDs</text>
       <text x="600" y="450" font-size="19" fill="#364153" text-anchor="middle">the index is in charge</text>
-      <text x="600" y="478" font-size="19" fill="#364153" text-anchor="middle">heals a lost file itself</text>
+      <text x="600" y="478" font-size="19" fill="#364153" text-anchor="middle">rebuilds a lost index itself</text>
     </g>
 
     <!-- mdbox: folders with indexes -> map -> storage files -->

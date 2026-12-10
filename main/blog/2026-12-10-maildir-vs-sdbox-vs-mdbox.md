@@ -35,7 +35,7 @@ That makes sdbox a format for the mail server alone. Nothing else should write i
 
 The file count is the same as with Maildir.
 
-**Choose sdbox when** only the mail server touches the mail, you want one file per message for simple backups and restores, and you like a format that repairs itself without your help.
+**Choose sdbox when** only the mail server touches the mail, you want one file per message for simple backups and restores, and you want a lost folder index rebuilt without your help.
 
 ## mdbox: many messages per file, shared by all folders
 
@@ -49,7 +49,9 @@ Three things follow from that.
 
 mdbox is also the only format with a **cold tier**: older messages can be moved to a second, cheaper disk and stay readable as before, as described on the [mdbox alt storage page](https://doc.yarilomail.org/latest/storage/mdbox_alt.html).
 
-The flip side is repair. Because the messages of all folders share the same files, a folder whose index is lost cannot be rebuilt from its own directory. YariloMail refuses to open such a folder rather than show it empty, and the fix is a storage-wide rebuild run by the operator while that user's mail is quiet. It works, but it is a step you have to take, not something the server does on its own.
+A lost or damaged message heals the same way as in sdbox: the folder is marked, the next open removes that message from the index, and the rest keep their UIDs.
+
+The flip side is a lost folder index. Because the messages of all folders share the same files, a folder whose index is lost cannot be rebuilt from its own directory. YariloMail refuses to open such a folder rather than show it empty, and the fix is a storage-wide rebuild run by the operator while that user's mail is quiet. It works, but it is a step you have to take, not something the server does on its own.
 
 **Choose mdbox when** mailboxes are large, the number of files matters to your storage or your backups, and you are ready to schedule purges.
 
@@ -61,7 +63,8 @@ The flip side is repair. Because the messages of all folders share the same file
 | Other programs may write the mail | yes | no | no |
 | Flags live in | the file name | the index | the index |
 | Space freed on delete | at once | at once | after a purge |
-| Lost index | rebuilt from the files | rebuilt from the files | storage-wide rebuild by the operator |
+| Lost or damaged message file | dropped from the index on the next open | dropped from the index on the next open | dropped from the index on the next open |
+| Lost folder index | rebuilt from the files | rebuilt from the files | storage-wide rebuild by the operator |
 | Cold tier for old mail | no | no | yes |
 
 Some things are the same in all three. [Encryption of mail at rest](https://doc.yarilomail.org/latest/storage/mail_encryption.html) works with every format. So does the `mail_fsync` setting, which decides what has reached the disk before the server confirms a delivery; its default syncs the message body, the one part of a mailbox that cannot be rebuilt.
@@ -86,7 +89,7 @@ The details, including what carries over and what does not, are in the [migratio
 ## A short answer
 
 - A small server, or mail that other programs also handle: **Maildir**.
-- Only the mail server touches the mail, and you want one file per message with self-repair: **sdbox**.
+- Only the mail server touches the mail, and you want one file per message and an index that rebuilds itself: **sdbox**.
 - Large mailboxes, millions of files, or a cheaper disk for old mail: **mdbox**, with a scheduled purge.
 
 The format is set by `storage.mail_driver`. Whatever you pick, you can convert later with `yarilo-migrate`.

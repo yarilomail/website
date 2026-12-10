@@ -13,7 +13,7 @@ description: "Maildir, sdbox and mdbox compared for a self-hosted IMAP server: h
 
 A mail server keeps every message somewhere on disk, and the way it lays them out is the mailbox format, also called the mail storage format. You pick it once, usually on day one, and live with it for years: it decides how many files the server keeps, what a backup looks like, what happens when a disk hiccups, and whether other tools can read the mail at all.
 
-YariloMail, an open-source IMAP and JMAP server you can self-host, supports all three formats: **Maildir**, **sdbox** and **mdbox**. This post explains what each one is, where each one fits, and how to move from one to another. The settings and the repair procedures are on the [storage page](https://doc.yarilomail.org/latest/storage/) of the documentation.
+YariloMail is a self-hosted mail server, open source, and supports all three formats: **Maildir**, **sdbox** and **mdbox**. This post explains what each one is, where each one fits, and how to move from one to another. The settings and the repair procedures are on the [storage page](https://doc.yarilomail.org/latest/storage/) of the documentation.
 
 ![Maildir and sdbox keep one file per message, mdbox keeps many messages in a few large files shared by all folders](/blog/maildir-sdbox-mdbox-formats.svg)
 
@@ -94,4 +94,4 @@ The details, including what carries over and what does not, are in the [migratio
 
 The format is set by `storage.mail_driver`. Whatever you pick, you can convert later with `yarilo-migrate`.
 
-YariloMail is an open-source mail server that serves all three formats over IMAP, POP3 and JMAP. The [installation guide](https://doc.yarilomail.org/latest/installation/) sets it up on one host or on Kubernetes.
+YariloMail is an open-source mail server: an IMAP server, a JMAP server and a POP3 server over any of the three formats. The [installation guide](https://doc.yarilomail.org/latest/installation/) sets it up on one host or on Kubernetes.

@@ -11,7 +11,7 @@ description: "JMAP vs IMAP compared: sync, push, round trips, sending and client
 
 *16 December 2026*
 
-Every mail app on a phone or a desktop talks to its server over IMAP, a protocol older than the web. JMAP is the newer answer to the same job, built on HTTP and JSON. If you run a self-hosted mail server, or are choosing one, the question is not which protocol wins but what each one costs you and your users. This post compares them on the points that decide it, and ends with what YariloMail, an open-source mail server that is both an IMAP server and a JMAP server, serves today.
+Almost every mail app on a phone or a desktop talks to its server over IMAP, a protocol older than the web. JMAP is the newer answer to the same job, built on HTTP and JSON. If you run a self-hosted mail server, or are choosing one, the question is not which protocol wins but what each one costs you and your users. This post compares them on the points that decide it, and ends with what YariloMail, an open-source mail server that is both an IMAP server and a JMAP server, serves today.
 
 ## The short answer
 
@@ -34,14 +34,14 @@ This is where the protocols differ most for a phone that loses its network all d
 
 ## Push
 
-- **IMAP** pushes with IDLE ([RFC 2177](https://www.rfc-editor.org/rfc/rfc2177.html)): the client keeps a connection open on one folder and the server tells it about new mail there. Watching ten folders means ten connections, or polling the rest.
+- **IMAP** pushes with IDLE ([RFC 2177](https://www.rfc-editor.org/rfc/rfc2177.html)): the client keeps a connection open on one folder and the server tells it about new mail there. With IDLE alone, watching ten folders means ten connections. The NOTIFY extension ([RFC 5465](https://www.rfc-editor.org/rfc/rfc5465.html)) lets one connection watch many folders, but the server and the client both have to support it.
 - **JMAP** pushes state changes for the whole account over one EventSource stream or one WebSocket ([RFC 8887](https://www.rfc-editor.org/rfc/rfc8887.html)). The client then asks for the changes with the same calls it uses to sync.
 
 Both need the connection to survive a proxy that drops idle traffic; our post on [running a JMAP server in production](/blog/2026-12-04-jmap-server-in-production.html) covers the keepalive settings that keep push alive behind a load balancer.
 
 ## Sending mail
 
-- **IMAP** only reads. Sending goes to a separate SMTP submission service with its own connection, login and error handling, and the client then appends a copy to the Sent folder itself.
+- **IMAP** does not send mail. Sending goes to a separate SMTP submission service with its own connection, login and error handling, and the client then appends a copy to the Sent folder itself.
 - **JMAP** sends through the same API with `EmailSubmission/set`, and can move the message to Sent in the same request.
 
 ## Clients and tooling
@@ -55,15 +55,15 @@ IMAP's lead here is large. Every mail app supports it, every programming languag
 | Transport | One TCP connection per session | HTTPS requests with JSON |
 | Batching | One command at a time, pipelined | Many method calls per request |
 | Resync | CONDSTORE and QRESYNC, per folder | Built in, per account |
-| Push | IDLE, one folder per connection | EventSource or WebSocket, whole account |
+| Push | IDLE on one folder, or NOTIFY for many | EventSource or WebSocket, whole account |
 | Sending | Separate SMTP submission | `EmailSubmission` in the same API |
 | Clients | Every mail app | Fewer, mostly web and new apps |
 
 ## What YariloMail serves
 
-- **IMAP server:** IMAP4rev2 with IMAP4rev1 compatibility, including IDLE, CONDSTORE, QRESYNC, MOVE, NAMESPACE and QUOTA. See the [IMAP configuration](https://doc.yarilomail.org/latest/protocols/imap.html).
+- **IMAP server:** IMAP4rev2 with IMAP4rev1 compatibility, including IDLE, NOTIFY, CONDSTORE, QRESYNC, MOVE, NAMESPACE and QUOTA. See the [IMAP configuration](https://doc.yarilomail.org/latest/protocols/imap.html).
 - **JMAP server:** core, mail, submission, quota, Sieve and vacation response, with push over EventSource and WebSocket and the same logins, penalties and policy as IMAP. See the [JMAP configuration](https://doc.yarilomail.org/latest/protocols/jmap.html).
-- **Not there yet on the JMAP side:** Web Push subscriptions, `queryChanges` (clients refetch a query instead), quota changes over JMAP, and delayed sending.
+- **Not there yet on the JMAP side:** Web Push subscriptions, `queryChanges` (clients refetch a query instead), and delayed sending.
 
 Both protocols read the same mailboxes, whichever [mailbox format](/blog/2026-12-10-maildir-vs-sdbox-vs-mdbox.html) you store them in, so a user can read mail in a phone app over IMAP and in a web app over JMAP at the same time.
 

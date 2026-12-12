@@ -46,7 +46,7 @@ Both need the connection to survive a proxy that drops idle traffic; our post on
 
 ## Clients and tooling
 
-IMAP's lead here is large. Every mail app supports it, every programming language has a library, and every admin knows how to test it with `openssl s_client`. JMAP clients are fewer, mostly web apps and newer projects, and libraries exist for the common languages. For a server, that settles the order: IMAP first, JMAP next to it, not instead of it.
+IMAP's lead here is large. Almost every mail app supports it, every programming language has a library, and every admin knows how to test it with `openssl s_client`. JMAP clients are fewer, mostly web apps and newer projects, and libraries exist for the common languages. For a server, that settles the order: IMAP first, JMAP next to it, not instead of it.
 
 ## Side by side
 
@@ -57,13 +57,13 @@ IMAP's lead here is large. Every mail app supports it, every programming languag
 | Resync | CONDSTORE and QRESYNC, per folder | Built in, per account |
 | Push | IDLE on one folder, or NOTIFY for many | EventSource or WebSocket, whole account |
 | Sending | Separate SMTP submission | `EmailSubmission` in the same API |
-| Clients | Every mail app | Fewer, mostly web and new apps |
+| Clients | Almost every mail app | Fewer, mostly web and new apps |
 
 ## What YariloMail serves
 
 - **IMAP server:** IMAP4rev2 with IMAP4rev1 compatibility, including IDLE, NOTIFY, CONDSTORE, QRESYNC, MOVE, NAMESPACE and QUOTA. See the [IMAP configuration](https://doc.yarilomail.org/latest/protocols/imap.html).
 - **JMAP server:** core, mail, submission, quota, Sieve and vacation response, with push over EventSource and WebSocket and the same logins, penalties and policy as IMAP. See the [JMAP configuration](https://doc.yarilomail.org/latest/protocols/jmap.html).
-- **Not there yet on the JMAP side:** Web Push subscriptions, `queryChanges` (clients refetch a query instead), and delayed sending.
+- **Not there yet on the JMAP side:** Web Push subscriptions, `Email/queryChanges` and `Mailbox/queryChanges` (clients refetch a query instead), and delayed sending.
 
 Both protocols read the same mailboxes, whichever [mailbox format](/blog/2026-12-10-maildir-vs-sdbox-vs-mdbox.html) you store them in, so a user can read mail in a phone app over IMAP and in a web app over JMAP at the same time.
 

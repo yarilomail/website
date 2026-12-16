@@ -42,3 +42,5 @@ jobs:
       run: node scripts/check-feed.mjs main/.vitepress/dist main
     - name: Every icon has CSS
       run: node scripts/check-icons.mjs main/.vitepress/dist main/.vitepress/theme main/.vitepress/components
+    - name: Every sitemap URL has lastmod
+      run: node scripts/check-sitemap.mjs main/.vitepress/dist

@@ -23,7 +23,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Read Expires
         id: expires
@@ -42,7 +42,7 @@ jobs:
       # Keeps one open issue in sync: opened inside the reminder window,
       # closed once the date has been moved.
       - name: Sync expiry issue
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         env:
           EXPIRES: ${{ steps.expires.outputs.expires }}
           DAYS: ${{ steps.expires.outputs.days }}

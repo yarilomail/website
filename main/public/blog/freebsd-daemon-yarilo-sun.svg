@@ -1,16 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t">
-<title id="t">A little red daemon relaxes in a deck chair under the YariloMail sun with a cocktail</title>
+<title id="t">A little red daemon with a trident and sneakers sips a cocktail in a deck chair under the YariloMail sun</title>
 <g stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
 <rect width="1200" height="640" fill="#faf6ee" stroke="none"/>
-<!-- sun -->
-<g transform="translate(930 150)">
-<g stroke="#e0701a" stroke-width="8">
-<path d="M0 -118 V-92 M0 118 V92 M-118 0 H-92 M118 0 H92 M-83 -83 L-65 -65 M83 83 L65 65 M-83 83 L-65 65 M83 -83 L65 -65"/>
-</g>
-<circle r="72" fill="#f6b23c"/>
-<path d="M-26 -10 q8 -8 16 0 M10 -10 q8 -8 16 0" fill="none"/>
-<path d="M-24 18 q24 22 48 0" fill="none"/>
-</g>
+<!-- sun: the YariloMail logo -->
+<circle cx="930" cy="150" r="128" fill="#fde68a" opacity="0.45" stroke="none"/>
+<image x="830" y="50" width="200" height="200" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCI+CjxkZWZzPgoKICA8IS0tIEZsYW1lIHJheXM6IGdvbGRlbiBhdCBiYXNlIOKGkiBmaWVyeSByZWQgYXQgdGlwcyAtLT4KICA8cmFkaWFsR3JhZGllbnQgaWQ9ImZsRyIgY3g9IjEwMCIgY3k9IjEwMCIgcj0iMTAwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICA8c3RvcCBvZmZzZXQ9Ijc2JSIgc3RvcC1jb2xvcj0iI2ZkZTA0NyIvPgogICAgPHN0b3Agb2Zmc2V0PSI5MCUiIHN0b3AtY29sb3I9IiNmOTczMTYiLz4KICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2MyNDEwYyIvPgogIDwvcmFkaWFsR3JhZGllbnQ+CgogIDwhLS0gSW5uZXIgZGlzazogZGVlcCB3YXJtIGRhcmsgKGdvbGQgc3ltYm9sIHBvcHMgYWdhaW5zdCBpdCkgLS0+CiAgPHJhZGlhbEdyYWRpZW50IGlkPSJka0JnIiBjeD0iNDAlIiBjeT0iMzUlIiByPSI2NSUiPgogICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzNiMGQwMiIvPgogICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNzgzNTBmIi8+CiAgPC9yYWRpYWxHcmFkaWVudD4KCiAgPCEtLSBLb2xvdnJhdCBhcm1zOiBicmlnaHQgZ29sZCBjZW50ZXIg4oaSIHdhcm0gYW1iZXIgb3V0ZXIgLS0+CiAgPHJhZGlhbEdyYWRpZW50IGlkPSJhcm1HIiBjeD0iMTAwIiBjeT0iMTAwIiByPSI3NCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgPHN0b3Agb2Zmc2V0PSIwJSIgICBzdG9wLWNvbG9yPSIjZmVmOWMzIi8+CiAgICA8c3RvcCBvZmZzZXQ9IjI1JSIgIHN0b3AtY29sb3I9IiNmZWYwOGEiLz4KICAgIDxzdG9wIG9mZnNldD0iNzAlIiAgc3RvcC1jb2xvcj0iI2ZiYmYyNCIvPgogICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjZjU5ZTBiIi8+CiAgPC9yYWRpYWxHcmFkaWVudD4KCiAgPCEtLSBDZW50cmFsIHN1biBkaXNjIC0tPgogIDxyYWRpYWxHcmFkaWVudCBpZD0iY3RyRyIgY3g9IjM2JSIgY3k9IjMzJSIgcj0iNjUlIj4KICAgIDxzdG9wIG9mZnNldD0iMCUiICAgc3RvcC1jb2xvcj0iI2ZmZmZmZiIvPgogICAgPHN0b3Agb2Zmc2V0PSIzNSUiICBzdG9wLWNvbG9yPSIjZmVmMDhhIi8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmYmJmMjQiLz4KICA8L3JhZGlhbEdyYWRpZW50PgoKICA8IS0tIEZsYW1lIHJheSBhdCAxMiBvJ2Nsb2NrOiB0aXAgcj05OSwgYmFzZSBy4omINzkgLS0+CiAgPHBhdGggaWQ9ImZsIiBmaWxsPSJ1cmwoI2ZsRykiCiAgICBkPSJNIDEwMCwxIEMgODcsNSA4MiwxNCA5MCwyMCBMIDEwMCwxOCBMIDExMCwyMCBDIDExOCwxNCAxMTMsNSAxMDAsMSBaIi8+CgogIDwhLS0gS29sb3ZyYXQgYXJtIGF0IDDCsCAodXAsIGNsb2Nrd2lzZSBob29rID0gcmlnaHQpLCB3aWR0aCAyMnB4IC0tPgogIDwhLS0gYXJtIHRvcCB5PTMyIChyPTY4KSwgaG9vayB0byB4PTEyNSAocuKJiDcyKSwgaG9vayBoZWlnaHQgMjJweCAtLT4KICA8cGF0aCBpZD0iYXJtIiBmaWxsPSJ1cmwoI2FybUcpIgogICAgZD0iTSA4OSwxMDAgTCA4OSwzMiBMIDEyNSwzMiBMIDEyNSw1NCBMIDExMSw1NCBMIDExMSwxMDAgWiIvPgoKPC9kZWZzPgoKPCEtLSBXYXJtIGNyZWFtIGJhY2tncm91bmQgLS0+CjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iMTAwIiBmaWxsPSIjZmZmYmViIi8+Cgo8IS0tIDE2IGZsYW1lIHJheXMgYXQgMjIuNcKwIHNwYWNpbmcgLS0+Cjx1c2UgaHJlZj0iI2ZsIiB0cmFuc2Zvcm09InJvdGF0ZSgwLDEwMCwxMDApIi8+Cjx1c2UgaHJlZj0iI2ZsIiB0cmFuc2Zvcm09InJvdGF0ZSgyMi41LDEwMCwxMDApIi8+Cjx1c2UgaHJlZj0iI2ZsIiB0cmFuc2Zvcm09InJvdGF0ZSg0NSwxMDAsMTAwKSIvPgo8dXNlIGhyZWY9IiNmbCIgdHJhbnNmb3JtPSJyb3RhdGUoNjcuNSwxMDAsMTAwKSIvPgo8dXNlIGhyZWY9IiNmbCIgdHJhbnNmb3JtPSJyb3RhdGUoOTAsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjZmwiIHRyYW5zZm9ybT0icm90YXRlKDExMi41LDEwMCwxMDApIi8+Cjx1c2UgaHJlZj0iI2ZsIiB0cmFuc2Zvcm09InJvdGF0ZSgxMzUsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjZmwiIHRyYW5zZm9ybT0icm90YXRlKDE1Ny41LDEwMCwxMDApIi8+Cjx1c2UgaHJlZj0iI2ZsIiB0cmFuc2Zvcm09InJvdGF0ZSgxODAsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjZmwiIHRyYW5zZm9ybT0icm90YXRlKDIwMi41LDEwMCwxMDApIi8+Cjx1c2UgaHJlZj0iI2ZsIiB0cmFuc2Zvcm09InJvdGF0ZSgyMjUsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjZmwiIHRyYW5zZm9ybT0icm90YXRlKDI0Ny41LDEwMCwxMDApIi8+Cjx1c2UgaHJlZj0iI2ZsIiB0cmFuc2Zvcm09InJvdGF0ZSgyNzAsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjZmwiIHRyYW5zZm9ybT0icm90YXRlKDI5Mi41LDEwMCwxMDApIi8+Cjx1c2UgaHJlZj0iI2ZsIiB0cmFuc2Zvcm09InJvdGF0ZSgzMTUsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjZmwiIHRyYW5zZm9ybT0icm90YXRlKDMzNy41LDEwMCwxMDApIi8+Cgo8IS0tIE1haW4gZGlzazogZGFyayBpbnRlcmlvciwgYm9sZCBvcmFuZ2UgYm9yZGVyIC0tPgo8Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9Ijc0IiBmaWxsPSJ1cmwoI2RrQmcpIiBzdHJva2U9IiNlYTU4MGMiIHN0cm9rZS13aWR0aD0iNSIvPgoKPCEtLSBJbm5lciBhY2NlbnQgcmluZyAtLT4KPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSI2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjk3MzE2IiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuNSIvPgoKPCEtLSA4LWFybSBjbG9ja3dpc2Uga29sb3ZyYXQgLS0+Cjx1c2UgaHJlZj0iI2FybSIgdHJhbnNmb3JtPSJyb3RhdGUoMCwxMDAsMTAwKSIvPgo8dXNlIGhyZWY9IiNhcm0iIHRyYW5zZm9ybT0icm90YXRlKDQ1LDEwMCwxMDApIi8+Cjx1c2UgaHJlZj0iI2FybSIgdHJhbnNmb3JtPSJyb3RhdGUoOTAsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjYXJtIiB0cmFuc2Zvcm09InJvdGF0ZSgxMzUsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjYXJtIiB0cmFuc2Zvcm09InJvdGF0ZSgxODAsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjYXJtIiB0cmFuc2Zvcm09InJvdGF0ZSgyMjUsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjYXJtIiB0cmFuc2Zvcm09InJvdGF0ZSgyNzAsMTAwLDEwMCkiLz4KPHVzZSBocmVmPSIjYXJtIiB0cmFuc2Zvcm09InJvdGF0ZSgzMTUsMTAwLDEwMCkiLz4KCjwhLS0gQ2VudHJhbCBzdW4gZGlzYyAoY292ZXJzIGFybSBvcmlnaW5zKSAtLT4KPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTAwIiByPSIxNCIgZmlsbD0idXJsKCNjdHJHKSIvPgo8Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmOTczMTYiIHN0cm9rZS13aWR0aD0iMS41Ii8+Cgo8L3N2Zz4K"/>
 <!-- ground and shadow -->
 <ellipse cx="560" cy="560" rx="420" ry="24" fill="#f1e4cc" stroke="none"/>
 <!-- deck chair: frame -->
@@ -19,14 +13,22 @@
 <path d="M452 300 L506 290 Q540 420 700 470 L640 478 Q480 440 452 300 Z" fill="#e0701a"/>
 <path d="M470 297 Q500 410 640 472 M488 294 Q520 418 670 472" fill="none" stroke="#faf6ee" stroke-width="8"/>
 <path d="M452 300 L506 290 Q540 420 700 470 L640 478 Q480 440 452 300 Z" fill="none"/>
+<!-- trident leaning on the chair -->
+<path d="M392 548 L326 236" fill="none" stroke="#7a2e1a" stroke-width="8"/>
+<path d="M300 246 Q318 260 334 248 Q348 238 352 222 M326 236 L318 200 M300 246 L290 214 M352 222 L348 190" fill="none" stroke="#1e293b" stroke-width="7"/>
+<path d="M318 200 l-6 12 l12 0 z M290 214 l-4 12 l12 -2 z M348 190 l-6 12 l12 0 z" fill="#1e293b"/>
 <!-- tail -->
 <path d="M470 452 C430 470 410 520 450 530 C470 534 470 512 456 512" fill="none" stroke="#c8262e" stroke-width="7"/>
 <path d="M444 512 l12 -14 l8 18 z" fill="#c8262e"/>
 <!-- legs -->
 <path d="M560 430 Q610 440 640 480 Q650 500 676 500" fill="none" stroke="#c8262e" stroke-width="16"/>
 <path d="M548 440 Q590 468 606 504 Q614 520 640 522" fill="none" stroke="#c8262e" stroke-width="16"/>
-<path d="M668 492 h30 a10 10 0 0 1 0 20 h-30 z" fill="#ffffff"/>
-<path d="M632 514 h30 a10 10 0 0 1 0 20 h-30 z" fill="#ffffff"/>
+<path d="M664 486 q4 -8 14 -6 l24 8 q14 6 10 18 h-48 z" fill="#ffffff"/>
+<path d="M664 506 h48" fill="none" stroke="#326ce5" stroke-width="6"/>
+<path d="M676 488 l4 8 M686 490 l4 8" fill="none" stroke-width="3"/>
+<path d="M628 508 q4 -8 14 -6 l24 8 q14 6 10 18 h-48 z" fill="#ffffff"/>
+<path d="M628 528 h48" fill="none" stroke="#326ce5" stroke-width="6"/>
+<path d="M640 510 l4 8 M650 512 l4 8" fill="none" stroke-width="3"/>
 <!-- body -->
 <path d="M478 360 Q470 420 520 446 Q570 462 586 420 Q596 380 560 352 Q520 330 478 360 Z" fill="#c8262e"/>
 <path d="M500 380 Q520 420 556 424" fill="none" stroke="#e8545a" stroke-width="6"/>
@@ -38,17 +40,18 @@
 <path d="M478 310 H540" fill="none"/>
 <rect x="482" y="306" width="22" height="16" rx="6" fill="#1e293b"/>
 <rect x="514" y="306" width="22" height="16" rx="6" fill="#1e293b"/>
-<path d="M496 340 q12 9 26 0" fill="none"/>
+<ellipse cx="520" cy="339" rx="6" ry="5" fill="#1e293b"/>
 <!-- arm behind head -->
 <path d="M482 376 Q440 340 466 296" fill="none" stroke="#c8262e" stroke-width="16"/>
-<!-- arm with cocktail -->
-<path d="M566 380 Q610 380 626 350" fill="none" stroke="#c8262e" stroke-width="16"/>
-<!-- cocktail glass -->
-<path d="M604 300 H656 L630 332 Z" fill="#f6b23c"/>
-<path d="M630 332 V356 M616 358 H644" fill="none"/>
-<path d="M640 304 L662 266" fill="none" stroke="#326ce5" stroke-width="5"/>
-<path d="M614 300 Q620 276 642 284" fill="#e0701a"/>
-<path d="M610 296 Q630 268 652 292 Z" fill="#e8545a"/>
+<!-- arm with cocktail, sipping through the straw -->
+<path d="M566 384 Q600 380 596 350" fill="none" stroke="#c8262e" stroke-width="16"/>
+<g transform="rotate(-18 584 330)">
+<path d="M560 300 H612 L586 332 Z" fill="#f6b23c"/>
+<path d="M586 332 V354 M572 356 H600" fill="none"/>
+<path d="M566 296 Q586 270 606 294 Z" fill="#e8545a"/>
+<circle cx="606" cy="296" r="7" fill="#9ccc65"/>
+</g>
+<path d="M578 306 L560 330 L524 338" fill="none" stroke="#326ce5" stroke-width="5"/>
 <!-- side table with second cocktail -->
 <path d="M760 548 V476 M724 476 H796" fill="none"/>
 <path d="M742 440 H782 L762 466 Z" fill="#f6b23c"/>

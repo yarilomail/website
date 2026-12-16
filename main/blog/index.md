@@ -1,6 +1,7 @@
 ---
 title: "Blog: mail server migration and operations"
 description: "Articles from the YariloMail developers on running a mail server: migrating an existing mail store, IMAP and JMAP in practice, storage formats and Kubernetes."
+updated: 2026-11-26
 ---
 
 # Blog

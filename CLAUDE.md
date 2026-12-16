@@ -68,7 +68,8 @@ A change to what a static page shows sets its `updated` to that day:
 Security, Support, Donate and `/blog/` (for a change to `BlogList.vue` or
 `Support.vue` too). A new advisory sets Security's `updated`. The date is the
 page's `lastmod` in the sitemap and is not read from git, because the image
-build has no git; a missed `updated` leaves the old date there. Posts follow
+build has no git. On a pull request, CI fails when such a file changed and
+the page's `updated` is not later than on the base. Posts follow
 their own rule (News posts).
 
 A link out of yarilomail.org is closed to indexing with `rel="nofollow"`; a

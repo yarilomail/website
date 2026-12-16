@@ -13,7 +13,7 @@ description: "YariloMail is now in the FreeBSD ports tree as mail/yarilo: instal
 
 FreeBSD has long been a home for mail servers: a stable base system, jails, ZFS and a ports tree that builds everything the same way. As of 15 December 2026 the tree has one more. YariloMail, an open-source mail server that is an IMAP server and a JMAP server in one, is now the port `mail/yarilo`. This post shows how to install it, start it and run a self-hosted mail server on FreeBSD without anything running as root but the supervisor.
 
-![The BSD daemon in board shorts and a tank top sips a cocktail in a deck chair under the YariloMail sun: YariloMail as a FreeBSD mail server](/blog/freebsd-daemon-yarilo-sun.webp)
+![The BSD daemon relaxes with a cocktail under the YariloMail sun, now that the self-hosted IMAP mail server runs on FreeBSD from the ports tree](/blog/freebsd-daemon-yarilo-sun.webp)
 
 ## What the port gives you
 

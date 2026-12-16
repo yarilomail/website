@@ -18,6 +18,7 @@ const PAGES = {
   'main/security.md': 'main/security.md',
   'main/.vitepress/components/Advisories.vue': 'main/security.md',
   'main/.vitepress/data/advisories.json': 'main/security.md',
+  'main/.vitepress/data/advisories.mts': 'main/security.md',
 }
 
 const base = process.argv[2]
@@ -29,15 +30,18 @@ const changed = git('diff', '--name-only', base, 'HEAD').split('\n').filter(Bool
 const pages = new Map()
 for (const f of changed) if (PAGES[f]) pages.set(PAGES[f], [...(pages.get(PAGES[f]) ?? []), f])
 
+// A page already dated today on the base keeps that date: a second PR of the
+// same day has nothing later to put there but a date in the future.
+const today = new Date().toISOString().slice(0, 10)
 const bad = []
 for (const [page, files] of pages) {
   const now = updated(readFileSync(page, 'utf8'))
   const old = before(page)
-  if (!now || (old && now <= old)) bad.push(`${page}: updated ${now ?? 'missing'} (was ${old}), changed: ${files.join(', ')}`)
+  if (!now || (old && now <= old && !(now === old && now === today))) bad.push(`${page}: updated ${now ?? 'missing'} (was ${old}), changed: ${files.join(', ')}`)
 }
 for (const b of bad) console.log(b)
 if (bad.length) {
   console.error(`${bad.length} page(s) changed without a newer updated date`)
   process.exit(1)
 }
-console.log(pages.size ? `${pages.size} changed page(s), each with a newer updated date` : 'no static page changed')
+console.log(pages.size ? `${pages.size} changed page(s), each with an updated date that is newer or today` : 'no static page changed')

@@ -81,9 +81,15 @@ const homeGraph = {
 const ogImage = '/og.png'
 const ogImageAlt = 'A user connecting a laptop and phone to the YariloMail cloud over IMAP, POP3, SIEVE, Submission and JMAP'
 
-// Each news and blog post's last change (frontmatter `updated`, else `date`), filled by
-// transformPageData and read when the sitemap is written.
+// Each news and blog post's last change (frontmatter `updated`, else `date`), and
+// any other page's frontmatter `updated`, filled by transformPageData and read
+// when the sitemap is written.
 const lastmod = new Map<string, string>()
+
+// Newest post date per kind: the home page lists the news, /blog/ the blog
+// posts, so a new post changes those pages too.
+const newest = { news: '', blog: '' }
+const later = (a?: string, b?: string) => ((a ?? '') > (b ?? '') ? a : b) || undefined
 
 // Every page's title and description, filled by transformPageData and written
 // to /llms.txt at buildEnd, so a new post is listed without edits here.
@@ -204,7 +210,10 @@ export default defineConfig({
     hostname,
     transformItems: (items) =>
       items.map((item) => {
-        const date = lastmod.get(new URL(item.url, `${hostname}/`).href)
+        const url = new URL(item.url, `${hostname}/`).href
+        let date = lastmod.get(url)
+        if (url === `${hostname}/`) date = later(date, newest.news)
+        if (url === `${hostname}/blog/`) date = later(date, newest.blog)
         return date ? { ...item, lastmod: date } : item
       }),
   },
@@ -275,6 +284,10 @@ export default defineConfig({
     if (isPost && published) {
       fm.head.push(['meta', { property: 'article:published_time', content: published }])
       fm.head.push(['meta', { property: 'article:modified_time', content: modified }])
+      lastmod.set(canonical, modified)
+      const kind = isNews ? 'news' : 'blog'
+      newest[kind] = later(newest[kind], modified) ?? ''
+    } else if (modified) {
       lastmod.set(canonical, modified)
     }
 

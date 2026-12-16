@@ -13,6 +13,12 @@ jobs:
     steps:
     - name: Checkout
       uses: actions/checkout@v4
+    # A page's `updated` is checked against the PR's base, so fetch that commit.
+    - name: Changed pages have a newer updated date
+      if: github.event_name == 'pull_request'
+      run: |
+        git fetch --no-tags --depth=1 origin ${{ github.event.pull_request.base.sha }}
+        node scripts/check-updated.mjs ${{ github.event.pull_request.base.sha }}
     - name: Setup Node
       uses: actions/setup-node@v4
       with:
@@ -42,3 +48,5 @@ jobs:
       run: node scripts/check-feed.mjs main/.vitepress/dist main
     - name: Every icon has CSS
       run: node scripts/check-icons.mjs main/.vitepress/dist main/.vitepress/theme main/.vitepress/components
+    - name: Every sitemap URL has lastmod
+      run: node scripts/check-sitemap.mjs main/.vitepress/dist

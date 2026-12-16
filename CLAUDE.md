@@ -63,6 +63,16 @@ Every page:
   and indexed under `.html`;
 - gives every image alt text that says what it shows.
 
+A change to what a static page shows sets its `updated` to that day:
+`main/index.md` for a change to `Home.vue`, the page's own file for
+Security, Support, Donate and `/blog/` (for a change to `BlogList.vue` or
+`Support.vue` too). A new advisory sets Security's `updated`. The date is the
+page's `lastmod` in the sitemap and is not read from git, because the image
+build has no git. On a pull request, CI fails when such a file changed and
+the page's `updated` is not later than on the base, unless it is already
+today's date (UTC) there. Posts follow
+their own rule (News posts).
+
 A link out of yarilomail.org is closed to indexing with `rel="nofollow"`; a
 link to this site or to the documentation at doc.yarilomail.org is not. In
 Markdown that is done by the renderer; a component takes the value from
@@ -198,7 +208,7 @@ block to a page's frontmatter for any of them.
 | `og:image`, `twitter:image`, `og:image:alt` | a post's `image` and `imageAlt`; the site's card for every other page |
 | `article:published_time`, `article:modified_time` | a post's `date` and `updated` |
 | JSON-LD | the home page: `Organization`, `WebSite`, `SoftwareApplication`, `SoftwareSourceCode`; a news or blog post: `BlogPosting` with the headline, the description and the dates |
-| `sitemap.xml` | every page, a post with its last-modified date |
+| `sitemap.xml` | every page with a last-modified date: a post's `date` or `updated`; another page's `updated`, which is set when its text changes; the home page and `/blog/` also take the newest news or blog post's date. CI fails on a URL without one |
 | `llms.txt` | the static pages and every news and blog post, each with its title and description |
 
 There is no `keywords` meta tag and none is to be added: search engines do

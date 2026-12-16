@@ -28,6 +28,10 @@ function wrap(text, max) {
   return lines
 }
 const subLines = sub ? wrap(sub, 40) : []
+// A title without a colon wraps over up to three lines of the bold headline:
+// IBM Plex Sans Bold at 60 px fits about 30 characters.
+const headLines = sub ? [head] : wrap(head, 30)
+if (headLines.length > 3) throw new Error(`${post}: the title wraps to ${headLines.length} lines; the card holds 3, shorten it`)
 if (subLines.length > 3) throw new Error(`${post}: the title after the colon wraps to ${subLines.length} lines; the card holds 3, shorten it`)
 const logo = readFileSync('main/public/favicon.svg').toString('base64')
 
@@ -37,7 +41,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <image x="80" y="64" width="72" height="72" href="data:image/svg+xml;base64,${logo}"/>
   <text x="168" y="114" font-family="IBM Plex Sans" font-size="40" fill="#1e293b"><tspan font-weight="700">Yarilo</tspan><tspan font-weight="400">Mail</tspan></text>
   <text x="80" y="232" font-family="IBM Plex Sans" font-weight="600" font-size="26" letter-spacing="4" fill="#e0701a">${release ? 'RELEASE' : section.toUpperCase()}</text>
-  <text x="80" y="${sub ? 318 : 330}" font-family="IBM Plex Sans" font-weight="700" font-size="${sub ? 76 : 68}" fill="#1e293b">${esc(head)}</text>
+  ${headLines.map((l, i) => `<text x="80" y="${sub ? 318 : headLines.length > 1 ? 318 + i * 74 : 330}" font-family="IBM Plex Sans" font-weight="700" font-size="${sub ? 76 : headLines.length > 1 ? 60 : 68}" fill="#1e293b">${esc(l)}</text>`).join('\n  ')}
   ${subLines.map((l, i) => `<text x="80" y="${390 + i * 58}" font-family="IBM Plex Sans" font-weight="600" font-size="46" fill="#475569">${esc(l)}</text>`).join('\n  ')}
   <rect x="80" y="546" width="1040" height="2" fill="#e8dcc6"/>
   <text x="80" y="590" font-family="IBM Plex Sans" font-weight="400" font-size="26" fill="#64748b">${esc(fm.date)}</text>

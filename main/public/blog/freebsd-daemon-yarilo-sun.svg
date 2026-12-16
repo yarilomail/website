@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t">
+<title id="t">A little red daemon relaxes in a deck chair under the YariloMail sun with a cocktail</title>
+<g stroke="#1e293b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect width="1200" height="640" fill="#faf6ee" stroke="none"/>
+<!-- sun -->
+<g transform="translate(930 150)">
+<g stroke="#e0701a" stroke-width="8">
+<path d="M0 -118 V-92 M0 118 V92 M-118 0 H-92 M118 0 H92 M-83 -83 L-65 -65 M83 83 L65 65 M-83 83 L-65 65 M83 -83 L65 -65"/>
+</g>
+<circle r="72" fill="#f6b23c"/>
+<path d="M-26 -10 q8 -8 16 0 M10 -10 q8 -8 16 0" fill="none"/>
+<path d="M-24 18 q24 22 48 0" fill="none"/>
+</g>
+<!-- ground and shadow -->
+<ellipse cx="560" cy="560" rx="420" ry="24" fill="#f1e4cc" stroke="none"/>
+<!-- deck chair: frame -->
+<path d="M352 548 L452 300 M720 548 L560 470 M392 450 L700 470 M620 548 L700 470" fill="none" stroke-width="7"/>
+<!-- fabric sling, striped -->
+<path d="M452 300 L506 290 Q540 420 700 470 L640 478 Q480 440 452 300 Z" fill="#e0701a"/>
+<path d="M470 297 Q500 410 640 472 M488 294 Q520 418 670 472" fill="none" stroke="#faf6ee" stroke-width="8"/>
+<path d="M452 300 L506 290 Q540 420 700 470 L640 478 Q480 440 452 300 Z" fill="none"/>
+<!-- tail -->
+<path d="M470 452 C430 470 410 520 450 530 C470 534 470 512 456 512" fill="none" stroke="#c8262e" stroke-width="7"/>
+<path d="M444 512 l12 -14 l8 18 z" fill="#c8262e"/>
+<!-- legs -->
+<path d="M560 430 Q610 440 640 480 Q650 500 676 500" fill="none" stroke="#c8262e" stroke-width="16"/>
+<path d="M548 440 Q590 468 606 504 Q614 520 640 522" fill="none" stroke="#c8262e" stroke-width="16"/>
+<path d="M668 492 h30 a10 10 0 0 1 0 20 h-30 z" fill="#ffffff"/>
+<path d="M632 514 h30 a10 10 0 0 1 0 20 h-30 z" fill="#ffffff"/>
+<!-- body -->
+<path d="M478 360 Q470 420 520 446 Q570 462 586 420 Q596 380 560 352 Q520 330 478 360 Z" fill="#c8262e"/>
+<path d="M500 380 Q520 420 556 424" fill="none" stroke="#e8545a" stroke-width="6"/>
+<!-- head -->
+<circle cx="505" cy="318" r="46" fill="#c8262e"/>
+<path d="M474 284 Q462 252 476 236 Q480 262 492 276" fill="#ffffff"/>
+<path d="M528 280 Q540 250 534 232 Q520 254 514 274" fill="#ffffff"/>
+<!-- sunglasses -->
+<path d="M478 310 H540" fill="none"/>
+<rect x="482" y="306" width="22" height="16" rx="6" fill="#1e293b"/>
+<rect x="514" y="306" width="22" height="16" rx="6" fill="#1e293b"/>
+<path d="M496 340 q12 9 26 0" fill="none"/>
+<!-- arm behind head -->
+<path d="M482 376 Q440 340 466 296" fill="none" stroke="#c8262e" stroke-width="16"/>
+<!-- arm with cocktail -->
+<path d="M566 380 Q610 380 626 350" fill="none" stroke="#c8262e" stroke-width="16"/>
+<!-- cocktail glass -->
+<path d="M604 300 H656 L630 332 Z" fill="#f6b23c"/>
+<path d="M630 332 V356 M616 358 H644" fill="none"/>
+<path d="M640 304 L662 266" fill="none" stroke="#326ce5" stroke-width="5"/>
+<path d="M614 300 Q620 276 642 284" fill="#e0701a"/>
+<path d="M610 296 Q630 268 652 292 Z" fill="#e8545a"/>
+<!-- side table with second cocktail -->
+<path d="M760 548 V476 M724 476 H796" fill="none"/>
+<path d="M742 440 H782 L762 466 Z" fill="#f6b23c"/>
+<path d="M762 466 V476" fill="none"/>
+<path d="M770 442 L786 412" fill="none" stroke="#326ce5" stroke-width="5"/>
+<circle cx="752" cy="440" r="8" fill="#9ccc65"/>
+</g>
+</svg>

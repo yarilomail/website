@@ -10,22 +10,24 @@ const sources = import.meta.glob(['../../blog/*.md', '!../../blog/index.md'], {
   import: 'default',
 }) as Record<string, string>
 
-// The first image in the article body; without one, the post's social card.
-function cover(path: string, card: string): string {
+// The first image in the article body with its alt; without one, the post's
+// social card, described by the headline.
+function cover(path: string, card: string, title: string): { src: string; alt: string } {
   const body = (sources[path] ?? '').replace(/^---[\s\S]*?\n---\n/, '')
-  const m = body.match(/!\[[^\]]*\]\(([^)\s]+)\)/)
-  return m ? m[1] : card
+  const m = body.match(/!\[([^\]]*)\]\(([^)\s]+)\)/)
+  return m ? { src: m[2], alt: m[1] } : { src: card, alt: title }
 }
 
 const posts = Object.entries(pages)
   .map(([path, mod]: [string, any]) => {
     const fm = mod.__pageData.frontmatter
+    const title = fm?.title ?? 'Untitled'
     return {
       date: fm?.date ?? '',
-      title: fm?.title ?? 'Untitled',
+      title,
       link: fm?.link ?? '#',
       description: fm?.description ?? '',
-      cover: cover(path, fm?.image ?? ''),
+      cover: cover(path, fm?.image ?? '', title),
     }
   })
   // By the date it names, not its text: "15 Aug" sorts after "04 Oct" as a string.
@@ -43,9 +45,9 @@ const posts = Object.entries(pages)
       >
         <div class="aspect-[1200/630] overflow-hidden bg-[#faf6ee]">
           <img
-            v-if="post.cover"
-            :src="withBase(post.cover)"
-            alt=""
+            v-if="post.cover.src"
+            :src="withBase(post.cover.src)"
+            :alt="post.cover.alt"
             width="1200"
             height="630"
             :loading="i < 2 ? 'eager' : 'lazy'"

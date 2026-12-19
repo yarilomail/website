@@ -11,11 +11,11 @@ const sources = import.meta.glob(['../../blog/*.md', '!../../blog/index.md'], {
 }) as Record<string, string>
 
 // The first image in the article body with its alt; without one, the post's
-// social card, described by the headline.
-function cover(path: string, card: string, title: string): { src: string; alt: string } {
+// social card with its imageAlt.
+function cover(path: string, card: string, cardAlt: string): { src: string; alt: string } {
   const body = (sources[path] ?? '').replace(/^---[\s\S]*?\n---\n/, '')
   const m = body.match(/!\[([^\]]*)\]\(([^)\s]+)\)/)
-  return m ? { src: m[2], alt: m[1] } : { src: card, alt: title }
+  return m ? { src: m[2], alt: m[1] } : { src: card, alt: cardAlt }
 }
 
 const posts = Object.entries(pages)
@@ -27,7 +27,7 @@ const posts = Object.entries(pages)
       title,
       link: fm?.link ?? '#',
       description: fm?.description ?? '',
-      cover: cover(path, fm?.image ?? '', title),
+      cover: cover(path, fm?.image ?? '', fm?.imageAlt ?? title),
     }
   })
   // By the date it names, not its text: "15 Aug" sorts after "04 Oct" as a string.

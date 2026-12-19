@@ -1,5 +1,6 @@
 ---
 date: 4 Dec 2026
+updated: 20 Dec 2026
 title: "JMAP server in production: push, limits, proxies"
 link: /blog/2026-12-04-jmap-server-in-production.html
 image: /blog/2026-12-04-jmap-server-in-production.png
@@ -15,7 +16,7 @@ JMAP is easy to try: one HTTPS endpoint, JSON in, JSON out. Running it for real 
 
 This post goes through how YariloMail answers them. Every setting named here is described on the [JMAP page](https://doc.yarilomail.org/latest/protocols/jmap.html) of the documentation.
 
-![JMAP and the other mail protocols in the YariloMail house](/blog/jmap-yarilomail-house.svg)
+![The JMAP robot opens the door of the YariloMail house while IMAP, POP3, LMTP and Sieve wave from the windows: a JMAP server in production beside the IMAP server](/blog/jmap-yarilomail-house.svg)
 
 ## Two processes, not one
 

@@ -1,5 +1,6 @@
 ---
 date: 30 Nov 2026
+updated: 20 Dec 2026
 title: "Dovecot alternative: IMAP and JMAP on Kubernetes"
 link: /blog/2026-11-30-dovecot-alternative-kubernetes.html
 image: /blog/2026-11-30-dovecot-alternative-kubernetes.png
@@ -15,7 +16,7 @@ Dovecot is the best-known open-source IMAP server, and for one server it needs n
 
 YariloMail is an open-source mail server written in Go for that case. It keeps the mailbox formats and the configuration vocabulary an administrator already knows, and it is laid out for Kubernetes from the start. This post says what that means in practice, and lists just as plainly what it does not cover yet.
 
-![YariloMail and Kubernetes teamwork](/blog/yarilo-kubernetes-tea.svg)
+![The YariloMail sun and the Kubernetes wheel share tea at one table: an open-source IMAP and JMAP mail server built to run on Kubernetes, as an alternative to Dovecot](/blog/yarilo-kubernetes-tea.svg)
 
 ## What stays the same
 

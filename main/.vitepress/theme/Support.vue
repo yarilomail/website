@@ -5,6 +5,8 @@ const DOCS = 'https://doc.yarilomail.org/latest'
 const topics = [
   {
     problem: 'Installing or upgrading',
+    answer:
+      'Pick the guide that matches the platform. Each one installs the same services, and an upgrade is the same steps with the new release.',
     links: [
       { text: 'Kubernetes with Helm', href: `${DOCS}/installation/` },
       { text: 'Docker Compose', href: `${DOCS}/installation/docker_compose.html` },
@@ -13,6 +15,8 @@ const topics = [
   },
   {
     problem: 'A mail app cannot connect',
+    answer:
+      'The ports are the usual ones: IMAP on 993 with TLS or 143 with STARTTLS, SMTP submission on 465 or 587, POP3 on 995 or 110, JMAP on 8443. Thunderbird, FairEmail and classic Outlook configure themselves through autoconfig; Apple Mail, the Gmail app and the new Outlook need the hosts and ports entered by hand.',
     links: [
       { text: 'listeners, ports and TLS modes', href: `${DOCS}/architecture/services.html` },
       { text: 'autoconfig for mail apps', href: `${DOCS}/installation/autoconfig.html` },
@@ -21,6 +25,8 @@ const topics = [
   },
   {
     problem: 'A login is refused',
+    answer:
+      'A password sent without TLS is refused while auth_allow_cleartext is false. With the login penalty enabled, repeated failures from one IP address slow that address down on every auth pod, and a successful login resets it.',
     links: [
       { text: 'authentication', href: `${DOCS}/auth/` },
       { text: 'OAuth2', href: `${DOCS}/auth/oauth2.html` },
@@ -29,6 +35,8 @@ const topics = [
   },
   {
     problem: 'Mail does not arrive',
+    answer:
+      'The MTA, such as Postfix, hands mail to the server over LMTP on port 24, and the LMTP reply says per recipient why a message was refused. Check the domain\'s MX record, the user\'s Sieve rules and the quota next.',
     links: [
       { text: 'LMTP delivery', href: `${DOCS}/protocols/lmtp.html` },
       { text: 'DNS records for mail', href: `${DOCS}/installation/dns.html` },
@@ -38,10 +46,14 @@ const topics = [
   },
   {
     problem: 'Search finds nothing',
+    answer:
+      'Full-text search is off until it is enabled with an engine; without the index, IMAP search falls back to reading the messages, which is slow on a large mailbox.',
     links: [{ text: 'full-text search', href: `${DOCS}/features/fts.html` }],
   },
   {
     problem: 'Moving existing mail',
+    answer:
+      'yarilo-migrate converts an existing Maildir or dbox store into the format the server uses, and leaves the source untouched. Run it with --dry-run first.',
     links: [
       { text: 'migrating a mail store', href: `${DOCS}/installation/migration.html` },
       { text: 'mailbox storage formats', href: `${DOCS}/storage/` },
@@ -49,6 +61,8 @@ const topics = [
   },
   {
     problem: 'What a setting does',
+    answer:
+      'Every key of yarilo.yaml is in the settings reference with its default; the RFC list says which protocol extensions the IMAP and JMAP server supports.',
     links: [
       { text: 'all settings', href: `${DOCS}/reference/settings.html` },
       { text: 'supported RFCs', href: `${DOCS}/reference/rfcs.html` },
@@ -74,13 +88,16 @@ const topics = [
           The
           <a :href="`${DOCS}/`" class="underline hover:text-brand" rel="noopener" target="_blank">documentation</a>
           covers installation, every protocol, authentication, storage and the
-          settings. The pages below answer the questions asked most often.
+          settings. The answers below cover the questions asked most often about the
+          self-hosted mail server, each with the page that explains it in full.
         </p>
         <ul class="type-body list-disc pl-6 flex flex-col gap-2">
           <li v-for="topic in topics" :key="topic.problem">
-            <strong>{{ topic.problem }}:</strong>
+            <strong>{{ topic.problem }}.</strong>
+            {{ topic.answer }}
+            See
             <template v-for="(link, i) in topic.links" :key="link.href">
-              {{ i === 0 ? ' ' : ', ' }}<a :href="link.href" class="underline hover:text-brand" rel="noopener" target="_blank">{{ link.text }}</a>
+              {{ i === 0 ? '' : ', ' }}<a :href="link.href" class="underline hover:text-brand" rel="noopener" target="_blank">{{ link.text }}</a>
             </template>.
           </li>
         </ul>

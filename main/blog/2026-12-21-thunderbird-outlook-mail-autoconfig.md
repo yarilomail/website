@@ -1,5 +1,6 @@
 ---
 date: 21 Dec 2026
+category: Mail clients
 title: "Mail autoconfig: Thunderbird and Outlook find your server"
 link: /blog/2026-12-21-thunderbird-outlook-mail-autoconfig.html
 image: /blog/2026-12-21-thunderbird-outlook-mail-autoconfig.png

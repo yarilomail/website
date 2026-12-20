@@ -1,5 +1,6 @@
 ---
 date: 30 Nov 2026
+category: Deployment
 updated: 20 Dec 2026
 title: "Dovecot alternative: IMAP and JMAP on Kubernetes"
 link: /blog/2026-11-30-dovecot-alternative-kubernetes.html

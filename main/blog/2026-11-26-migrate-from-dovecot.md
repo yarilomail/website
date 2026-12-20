@@ -1,5 +1,6 @@
 ---
 date: 26 Nov 2026
+category: Migration
 title: "Migrate from Dovecot: same store, same UIDs"
 link: /blog/2026-11-26-migrate-from-dovecot.html
 image: /blog/2026-11-26-migrate-from-dovecot.png

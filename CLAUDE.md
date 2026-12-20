@@ -133,6 +133,11 @@ measurement. A release is announced in the news, not here.
 A post is `main/blog/YYYY-MM-DD-<slug>.md`, the date being the day it is
 published, with the same frontmatter as a news post (`date`, `title`, `link`,
 `image`, `imageAlt`, `description`, and `updated` after a correction).
+Blog posts also carry `category`: one of Protocols, Deployment, Storage,
+Migration, Mail clients (the list in `main/.vitepress/components/BlogList.vue`).
+Any other value fails the build. `/blog/` filters by category and shows eight
+cards a page; adding `category` to an existing post is not a correction and
+does not set `updated`.
 
 - The slug says what the article is about in the words a person searches
   with (`migrate-from-dovecot`). It is the URL and it is permanent.

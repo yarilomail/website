@@ -1,5 +1,6 @@
 ---
 date: 10 Dec 2026
+category: Storage
 updated: 20 Dec 2026
 title: "Maildir, sdbox or mdbox: choosing a mailbox format"
 link: /blog/2026-12-10-maildir-vs-sdbox-vs-mdbox.html

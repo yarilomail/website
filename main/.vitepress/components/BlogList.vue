@@ -90,7 +90,7 @@ watch(active, (slug) => history.replaceState(null, '', slug ? `#${slug}` : locat
   <div class="not-prose mt-8 rounded-lg bg-[#f3ece0] p-4 sm:p-6">
     <div class="lg:grid lg:grid-cols-[minmax(0,1fr)_14rem] lg:items-start lg:gap-6">
     <!-- A row of buttons above the cards on a phone, a column on the right from lg up. -->
-    <aside class="mb-5 lg:order-2 lg:mb-0 lg:sticky lg:top-24 lg:rounded-lg lg:border lg:border-[#e8dcc6] lg:bg-white lg:p-4">
+    <aside class="mb-5 lg:order-2 lg:mb-0 lg:rounded-lg lg:border lg:border-[#e8dcc6] lg:bg-white lg:p-4">
       <h2 class="hidden lg:block mb-3 text-sm font-bold uppercase tracking-wide text-gray-500">Categories</h2>
       <nav aria-label="Blog categories" class="flex flex-wrap gap-2 lg:flex-col lg:gap-1">
         <button

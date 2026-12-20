@@ -16,6 +16,11 @@ const sources = import.meta.glob(['../../blog/*.md', '!../../blog/index.md'], {
 const CATEGORIES = ['Protocols', 'Deployment', 'Storage', 'Migration', 'Mail clients'] as const
 const PAGE_SIZE = 8
 
+// Category buttons: pills in a row on a phone, full-width rows in the right column.
+const CHIP = 'flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm font-semibold transition lg:justify-between lg:rounded-md lg:border-transparent lg:px-3 lg:py-1.5 lg:text-left'
+const CHIP_ON = 'border-brand bg-brand text-white lg:border-brand'
+const CHIP_OFF = 'border-[#e8dcc6] bg-white text-ink hover:border-brand lg:hover:bg-[#faf6ee]'
+
 // The first image in the article body with its alt; without one, the post's
 // social card with its imageAlt.
 function cover(path: string, card: string, cardAlt: string): { src: string; alt: string } {
@@ -83,27 +88,33 @@ watch(active, (slug) => history.replaceState(null, '', slug ? `#${slug}` : locat
 
 <template>
   <div class="not-prose mt-8 rounded-lg bg-[#f3ece0] p-4 sm:p-6">
-    <nav aria-label="Blog categories" class="mb-5 flex flex-wrap gap-2">
-      <button
-        type="button"
-        :aria-pressed="!active"
-        :class="['rounded-full border px-3 py-1 text-sm font-semibold transition', !active ? 'border-brand bg-brand text-white' : 'border-[#e8dcc6] bg-white text-ink hover:border-brand']"
-        @click="choose('')"
-      >
-        All <span class="opacity-70">{{ posts.length }}</span>
-      </button>
-      <button
-        v-for="c in categories"
-        :key="c.slug"
-        type="button"
-        :aria-pressed="active === c.slug"
-        :class="['rounded-full border px-3 py-1 text-sm font-semibold transition', active === c.slug ? 'border-brand bg-brand text-white' : 'border-[#e8dcc6] bg-white text-ink hover:border-brand']"
-        @click="choose(c.slug)"
-      >
-        {{ c.name }} <span class="opacity-70">{{ c.count }}</span>
-      </button>
-    </nav>
+    <div class="lg:grid lg:grid-cols-[minmax(0,1fr)_14rem] lg:items-start lg:gap-6">
+    <!-- A row of buttons above the cards on a phone, a column on the right from lg up. -->
+    <aside class="mb-5 lg:order-2 lg:mb-0 lg:sticky lg:top-24 lg:rounded-lg lg:border lg:border-[#e8dcc6] lg:bg-white lg:p-4">
+      <h2 class="hidden lg:block mb-3 text-sm font-bold uppercase tracking-wide text-gray-500">Categories</h2>
+      <nav aria-label="Blog categories" class="flex flex-wrap gap-2 lg:flex-col lg:gap-1">
+        <button
+          type="button"
+          :aria-pressed="!active"
+          :class="[CHIP, !active ? CHIP_ON : CHIP_OFF]"
+          @click="choose('')"
+        >
+          <span>All</span> <span class="opacity-70">{{ posts.length }}</span>
+        </button>
+        <button
+          v-for="c in categories"
+          :key="c.slug"
+          type="button"
+          :aria-pressed="active === c.slug"
+          :class="[CHIP, active === c.slug ? CHIP_ON : CHIP_OFF]"
+          @click="choose(c.slug)"
+        >
+          <span>{{ c.name }}</span> <span class="opacity-70">{{ c.count }}</span>
+        </button>
+      </nav>
+    </aside>
 
+    <div class="lg:order-1">
     <div class="grid gap-6 md:grid-cols-2">
       <a
         v-for="(post, i) in posts"
@@ -145,5 +156,7 @@ watch(active, (slug) => history.replaceState(null, '', slug ? `#${slug}` : locat
         {{ n }}
       </button>
     </nav>
+    </div>
+    </div>
   </div>
 </template>

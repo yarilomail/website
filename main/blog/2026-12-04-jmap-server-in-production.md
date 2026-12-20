@@ -1,5 +1,6 @@
 ---
 date: 4 Dec 2026
+category: Protocols
 updated: 20 Dec 2026
 title: "JMAP server in production: push, limits, proxies"
 link: /blog/2026-12-04-jmap-server-in-production.html

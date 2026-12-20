@@ -1,5 +1,6 @@
 ---
 date: 16 Dec 2026
+category: Protocols
 title: "JMAP vs IMAP: which protocol your mail server needs"
 link: /blog/2026-12-16-jmap-vs-imap.html
 image: /blog/2026-12-16-jmap-vs-imap.png

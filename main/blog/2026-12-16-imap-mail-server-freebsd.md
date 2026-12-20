@@ -1,5 +1,6 @@
 ---
 date: 16 Dec 2026
+category: Deployment
 title: "How to run a self-hosted IMAP mail server on FreeBSD"
 link: /blog/2026-12-16-imap-mail-server-freebsd.html
 image: /blog/2026-12-16-imap-mail-server-freebsd.png

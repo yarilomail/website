@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from 'vue'
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { withBase } from 'vitepress'
 
 // Every post but the index page itself.
@@ -64,11 +64,21 @@ function choose(slug: string) {
   page.value = 1
 }
 
-onMounted(() => {
+// The chosen category lives in the URL hash. A hash changed from outside
+// (back button, a pasted link) picks the category again from page one.
+function readHash() {
   const hash = decodeURIComponent(location.hash.slice(1))
-  if (categories.some((c) => c.slug === hash)) active.value = hash
+  active.value = categories.some((c) => c.slug === hash) ? hash : ''
+  page.value = 1
+}
+
+onMounted(() => {
+  readHash()
+  window.addEventListener('hashchange', readHash)
 })
-watch(active, (slug) => history.replaceState(null, '', slug ? `#${slug}` : location.pathname))
+onUnmounted(() => window.removeEventListener('hashchange', readHash))
+// Clearing the filter keeps the query string; only the hash goes.
+watch(active, (slug) => history.replaceState(null, '', slug ? `#${slug}` : location.pathname + location.search))
 </script>
 
 <template>

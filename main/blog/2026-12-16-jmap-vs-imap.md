@@ -1,9 +1,10 @@
 ---
 date: 16 Dec 2026
+category: Protocols
 title: "JMAP vs IMAP: which protocol your mail server needs"
 link: /blog/2026-12-16-jmap-vs-imap.html
 image: /blog/2026-12-16-jmap-vs-imap.png
-imageAlt: "Card: JMAP vs IMAP, which protocol your self-hosted mail server needs"
+imageAlt: "Card: JMAP vs IMAP, the two protocols a self-hosted mail server can offer, compared"
 description: "JMAP vs IMAP compared: sync, push, round trips, sending and client support, and why a self-hosted mail server should offer the JMAP server and IMAP server both."
 ---
 

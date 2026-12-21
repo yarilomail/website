@@ -1,9 +1,10 @@
 ---
 date: 26 Nov 2026
+category: Migration
 title: "Migrate from Dovecot: same store, same UIDs"
 link: /blog/2026-11-26-migrate-from-dovecot.html
 image: /blog/2026-11-26-migrate-from-dovecot.png
-imageAlt: "Card: Migrate from Dovecot: same store, same UIDs"
+imageAlt: "Card: migrating a Dovecot mail store to YariloMail with the same UIDs"
 description: "Three ways to move a Dovecot mail store to YariloMail: adopt mdbox or sdbox in place and keep the UIDs, import into a new store, or point at a Maildir tree."
 ---
 

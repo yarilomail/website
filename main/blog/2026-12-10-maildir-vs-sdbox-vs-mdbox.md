@@ -1,5 +1,7 @@
 ---
 date: 10 Dec 2026
+category: Storage
+updated: 20 Dec 2026
 title: "Maildir, sdbox or mdbox: choosing a mailbox format"
 link: /blog/2026-12-10-maildir-vs-sdbox-vs-mdbox.html
 image: /blog/2026-12-10-maildir-vs-sdbox-vs-mdbox.png
@@ -15,7 +17,7 @@ A mail server keeps every message somewhere on disk, and the way it lays them ou
 
 YariloMail is a self-hosted mail server, open source, and supports all three formats: **Maildir**, **sdbox** and **mdbox**. This post explains what each one is, where each one fits, and how to move from one to another. The settings and the repair procedures are on the [storage page](https://doc.yarilomail.org/latest/storage/) of the documentation.
 
-![Maildir and sdbox keep one file per message, mdbox keeps many messages in a few large files shared by all folders](/blog/maildir-sdbox-mdbox-formats.svg)
+![Maildir and sdbox keep one file per message while mdbox packs many messages into a few large files: the three mailbox formats of a self-hosted IMAP server side by side](/blog/maildir-sdbox-mdbox-formats.svg)
 
 ## Maildir: one file per message, readable by anything
 

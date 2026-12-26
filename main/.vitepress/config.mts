@@ -106,7 +106,7 @@ function buildLlmsTxt(outDir: string) {
       .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''))
   const news = posts('news')
   const blog = posts('blog')
-  const project = [page('/security.html'), page('/support.html'), page('/donate.html')].filter((p) => p !== undefined)
+  const project = [page('/security.html'), page('/yarilo-support.html'), page('/donate.html')].filter((p) => p !== undefined)
   const text = [
     '# YariloMail',
     '',
@@ -325,7 +325,7 @@ export default defineConfig({
       { text: 'Documentation', link: 'https://doc.yarilomail.org/latest/' },
       { text: 'Blog', link: '/blog/' },
       { text: 'Releases', link: 'https://github.com/yarilomail/yarilo/releases' },
-      { text: 'Support', link: '/support.html' },
+      { text: 'Support', link: '/yarilo-support.html' },
       { text: 'Security', link: '/security.html' },
       { text: 'Donate', link: '/donate.html' },
       { text: 'GitHub', link: 'https://github.com/yarilomail/yarilo' },

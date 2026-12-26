@@ -16,12 +16,12 @@ test('a link out of the domain is closed to indexing', () => {
 test('the site and its subdomains stay open', () => {
   for (const href of [
     'https://doc.yarilomail.org/latest/',
-    'https://yarilomail.org/support.html',
+    'https://yarilomail.org/yarilo-support.html',
     'https://yarilomail.org',
     '//doc.yarilomail.org/latest/',
   ]) assert.equal(linkRel(href), OWN_REL, href)
 })
 
 test('a relative link carries no rel', () => {
-  for (const href of ['/support.html', '#advisories', 'news/x.html']) assert.equal(linkRel(href), undefined, href)
+  for (const href of ['/yarilo-support.html', '#advisories', 'news/x.html']) assert.equal(linkRel(href), undefined, href)
 })

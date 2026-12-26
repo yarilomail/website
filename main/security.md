@@ -29,7 +29,7 @@ reproduce, and the impact you observed.
 
 We acknowledge a report within 7 days.
 
-For bugs that are not security issues, see [Support](/support.html).
+For bugs that are not security issues, see [Support](/yarilo-support.html).
 
 ## Advisories
 

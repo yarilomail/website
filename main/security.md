@@ -1,7 +1,7 @@
 ---
 description: "Report a security vulnerability in YariloMail privately via GitHub or security@yarilomail.org, and read published security advisories."
 title: "Security: report a vulnerability, advisories"
-updated: 2026-11-18
+updated: 2026-12-26
 ---
 
 <script setup>

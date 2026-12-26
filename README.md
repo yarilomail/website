@@ -44,7 +44,7 @@ npm run -w main test          # unit tests (node:test)
 - `main/index.md` + `main/.vitepress/theme/Home.vue` - landing page
 - `main/news/*.md` - news entries (frontmatter: `date`, `title`, `link`)
 - `main/blog/*.md` - blog posts, listed at `/blog/` by `main/blog/index.md`
-- `main/security.md`, `main/support.md` - static pages
+- `main/security.md`, `main/yarilo-support.md` - static pages
 - `main/.vitepress/data/advisories.json` - security advisories listed on
   `/security`, one object per advisory: `id` (CVE), `date` (`YYYY-MM-DD`),
   `severity` (`critical` | `high` | `moderate` | `low`), `summary`, `link`

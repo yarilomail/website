@@ -47,7 +47,7 @@ a workflow, a check script.
 
 - `main/index.md` carries the home page's frontmatter only; its content is
   `main/.vitepress/theme/Home.vue`.
-- `main/security.md`, `main/support.md`, `main/donate.md` are the static
+- `main/security.md`, `main/yarilo-support.md`, `main/donate.md` are the static
   pages; the advisories on Security come from
   `main/.vitepress/data/advisories.json`.
 - `main/news/*.md` are the news posts.
@@ -59,7 +59,7 @@ Every page:
 - has `title` and `description` in its frontmatter (Search metadata);
 - has exactly one `<h1>`;
 - links to another page of this site with its `.html` URL
-  (`/support.html`, not `/support`): every page but the home page is served
+  (`/yarilo-support.html`, not `/yarilo-support`): every page but the home page is served
   and indexed under `.html`;
 - gives every image alt text that says what it shows.
 

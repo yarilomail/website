@@ -77,7 +77,7 @@ const social = [
           <span :class="s.icon" class="text-xl" aria-hidden="true" />
         </a>
       </div>
-      &copy; 2026 YariloMail &middot; open-source mail server &middot;
+      &copy; 2026&ndash;2027 YariloMail &middot; open-source mail server &middot;
       <a class="underline hover:text-brand" href="https://github.com/yarilomail/website" rel="nofollow noopener noreferrer" target="_blank">source</a>
     </footer>
   </div>

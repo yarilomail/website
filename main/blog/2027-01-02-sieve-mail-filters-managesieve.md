@@ -14,6 +14,8 @@ description: "Sieve filters on a self-hosted IMAP server: sort mail into folders
 
 Most people sort their mail with rules in a mail app. Those rules run only while the app is open, on one device, and the phone never sees them. Sieve (RFC 5228) moves the rules to the IMAP server: they run when a message is delivered, so the mail is in the right folder before any app connects. This post shows how Sieve works on a self-hosted mail server, gives scripts for the common jobs, and shows how a user uploads them with ManageSieve. The examples run on the YariloMail IMAP server and work on any server that supports the same extensions.
 
+![Yarilo sorts incoming mail into INBOX, Lists and Junk using Sieve filters](/blog/sieve-pneumatic-mail-yarilo.webp)
+
 ## Where a Sieve script runs
 
 The mail transfer agent hands a message to the IMAP server over LMTP. Before the message is stored, the server runs the recipient's **active script**. A user can keep several scripts, but only one is active at a time. The script decides what happens to the message:

@@ -4,7 +4,7 @@ category: Deployment
 title: "How to run a self-hosted IMAP mail server on FreeBSD"
 link: /blog/2026-12-16-imap-mail-server-freebsd.html
 image: /blog/2026-12-16-imap-mail-server-freebsd.png
-imageAlt: "Card: how to run a self-hosted IMAP mail server on FreeBSD"
+imageAlt: "The BSD daemon relaxes with a cocktail under the YariloMail sun, now that the self-hosted IMAP mail server runs on FreeBSD from the ports tree"
 description: "YariloMail is now in the FreeBSD ports tree as mail/yarilo: install the open-source IMAP and JMAP server with pkg or ports and run it without root."
 ---
 

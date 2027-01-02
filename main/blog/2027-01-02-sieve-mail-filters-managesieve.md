@@ -4,7 +4,7 @@ category: Protocols
 title: "Sieve mail filters: rules, vacation and ManageSieve"
 link: /blog/2027-01-02-sieve-mail-filters-managesieve.html
 image: /blog/2027-01-02-sieve-mail-filters-managesieve.png
-imageAlt: "Card: Sieve mail filters: rules, vacation and ManageSieve"
+imageAlt: "Yarilo sorts incoming mail into INBOX, Lists and Junk using Sieve filters"
 description: "Sieve filters on a self-hosted IMAP server: sort mail into folders, send vacation replies, forward a copy, and upload scripts with ManageSieve on port 4190."
 ---
 

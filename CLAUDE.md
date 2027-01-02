@@ -146,7 +146,11 @@ does not set `updated`.
   brand: the page title is the headline with ` | YariloMail` appended, and
   the two together fit 70 characters.
 - The card is made by `node scripts/og-card.mjs main/blog/<post>.md` and
-  lands in `main/public/blog/`. The headline is split at its first colon:
+  lands in `main/public/blog/`. A post with an illustration shares that
+  illustration: the script makes the card from the first picture in the text,
+  and `imageAlt` is the picture's alt text, word for word. Make the card again
+  when the picture changes.
+- Without an illustration the card carries the headline, split at its first colon:
   the part before it is drawn large and must fit one line of about 24
   characters, the part after it three lines of about 40.
 - An article may name the server its reader is moving from, when the article
@@ -239,7 +243,7 @@ Every PR builds the site and runs:
 | `npm run -w main test` | a unit test fails |
 | `npm audit --audit-level=high` | a dependency has a high or critical advisory |
 | `scripts/check-titles.mjs` | a page title is missing or longer than 70 characters |
-| `scripts/check-meta.mjs` | a title lacks the ` \| YariloMail` suffix or repeats another page's; a description is outside 120 to 160 characters or repeats another page's; a `keywords` tag appears |
+| `scripts/check-meta.mjs` | a title lacks the ` \| YariloMail` suffix or repeats another page's; a description is outside 120 to 160 characters or repeats another page's; a `keywords` tag appears; a post with an illustration has another `imageAlt` than the illustration's alt |
 | `scripts/check-urls.mjs` | a link to a page of this site has no `.html` |
 | `scripts/check-h1.mjs` | a page does not have exactly one `<h1>` |
 | `scripts/check-nofollow.mjs` | a link out of yarilomail.org has no `rel="nofollow"`, or a link to the site or its documentation has it |

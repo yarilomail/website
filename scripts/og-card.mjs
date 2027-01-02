@@ -1,15 +1,37 @@
-// Renders a news or blog post's 1200x630 social card with rsvg-convert and IBM Plex Sans;
+// Renders a news or blog post's 1200x630 social card with rsvg-convert and IBM Plex Sans.
+// A post with an illustration shares the illustration; any other gets its headline drawn;
 // on macOS set PANGOCAIRO_BACKEND=fontconfig, or pango takes the font via CoreText.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
-import { basename, dirname, join } from 'node:path'
+import { basename, dirname, extname, join } from 'node:path'
 
 const post = process.argv[2]
 if (!post) throw new Error('usage: node scripts/og-card.mjs main/<news|blog>/<post>.md')
 // The section the post is in names its label and where its card goes.
 const section = basename(dirname(post))
+const source = readFileSync(post, 'utf8')
+const out = join('main/public', section, basename(post, '.md') + '.png')
+const render = (svg) => {
+  writeFileSync(out, execFileSync('rsvg-convert', ['-w', '1200', '-h', '630', '-f', 'png'], { input: svg }))
+  console.log(out)
+}
+
+const illustration = source.match(/^!\[[^\]]*\]\((\/[^)\s]+)\)/m)?.[1]
+if (illustration) {
+  const type = { '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png' }[extname(illustration)]
+  if (!type) throw new Error(`${post}: the illustration must be svg, webp or png: ${illustration}`)
+  const data = readFileSync(join('main/public', illustration)).toString('base64')
+  // The box is the card's width and far taller than the card, so the picture
+  // always spans the width and only its top and bottom can be cut.
+  render(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#faf6ee"/>
+  <image x="0" y="-685" width="1200" height="2000" preserveAspectRatio="xMidYMid meet" href="data:${type};base64,${data}"/>
+</svg>`)
+  process.exit(0)
+}
+
 const fm = Object.fromEntries(
-  readFileSync(post, 'utf8').split('---')[1].trim().split('\n')
+  source.split('---')[1].trim().split('\n')
     .map((l) => l.match(/^(\w+):\s*"?(.*?)"?\s*$/)).filter(Boolean).map((m) => [m[1], m[2]]),
 )
 const [head, ...rest] = fm.title.split(':')
@@ -48,6 +70,4 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <text x="1120" y="590" text-anchor="end" font-family="IBM Plex Sans" font-weight="600" font-size="26" fill="#64748b">yarilomail.org</text>
 </svg>`
 
-const out = join('main/public', section, basename(post, '.md') + '.png')
-writeFileSync(out, execFileSync('rsvg-convert', ['-w', '1200', '-h', '630', '-f', 'png'], { input: svg }))
-console.log(out)
+render(svg)

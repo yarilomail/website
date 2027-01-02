@@ -5,7 +5,7 @@ updated: 20 Dec 2026
 title: "Maildir, sdbox or mdbox: choosing a mailbox format"
 link: /blog/2026-12-10-maildir-vs-sdbox-vs-mdbox.html
 image: /blog/2026-12-10-maildir-vs-sdbox-vs-mdbox.png
-imageAlt: "Card: Maildir, sdbox or mdbox: choosing a mailbox format"
+imageAlt: "Maildir and sdbox keep one file per message while mdbox packs many messages into a few large files: the three mailbox formats of a self-hosted IMAP server side by side"
 description: "Maildir, sdbox and mdbox compared for a self-hosted IMAP server: how each stores mail on disk, what it costs, what breaks, and how to convert between them."
 ---
 

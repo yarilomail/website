@@ -4,7 +4,7 @@ category: Mail clients
 title: "Mail autoconfig: Thunderbird and Outlook find your server"
 link: /blog/2026-12-21-thunderbird-outlook-mail-autoconfig.html
 image: /blog/2026-12-21-thunderbird-outlook-mail-autoconfig.png
-imageAlt: "Card: Mail autoconfig: Thunderbird and Outlook find your server"
+imageAlt: "The orange autoconfig robot at the front desk of the YariloMail hotel hands a laptop and a phone the same guest pass for the IMAP, POP3 and SMTP rooms 993, 995, 465 and 587 of a self-hosted mail server, and points CalDAV, CardDAV and JMAP down the corridor"
 description: "Let Thunderbird and Outlook set themselves up for your self-hosted mail server: yarilo-autoconfig, part of YariloMail, works in front of any IMAP server."
 ---
 

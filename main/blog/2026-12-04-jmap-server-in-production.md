@@ -5,7 +5,7 @@ updated: 20 Dec 2026
 title: "JMAP server in production: push, limits, proxies"
 link: /blog/2026-12-04-jmap-server-in-production.html
 image: /blog/2026-12-04-jmap-server-in-production.png
-imageAlt: "Card: JMAP server in production: push, limits, proxies"
+imageAlt: "The JMAP robot opens the door of the YariloMail house while IMAP, POP3, LMTP and Sieve wave from the windows: a JMAP server in production beside the IMAP server"
 description: "Running a JMAP server in production with YariloMail: two processes, the limits a client reads, push over EventSource and WebSocket, and the proxy in front."
 ---
 

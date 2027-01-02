@@ -1,7 +1,8 @@
 // Fails when a built page's search metadata breaks the rules in CLAUDE.md,
 // "Search metadata": a title with the site suffix and unique; a description
 // of 120 to 160 characters, unique; no keywords tag. The title's length is
-// check-titles.mjs's.
+// check-titles.mjs's. Also fails when a post with an illustration shares
+// another picture: its card's alt must be the illustration's.
 // Usage: check-meta.mjs <site dir>
 
 import { readFileSync, readdirSync } from 'node:fs'
@@ -20,6 +21,11 @@ for (const f of readdirSync(dir, { recursive: true }).filter(f => f.endsWith('.h
   if (!title.endsWith(SUFFIX)) bad.push(`${f}: title without "${SUFFIX}": ${title}`)
   if (desc.length < 120 || desc.length > 160) bad.push(`${f}: description of ${desc.length} characters`)
   if (/<meta name="keywords"/i.test(html)) bad.push(`${f}: a keywords tag`)
+  if (/^(blog|news)\/\d/.test(f)) {
+    const alt = html.match(/<main[\s\S]*?<img [^>]*alt="([^"]*)"/)?.[1]
+    const cardAlt = html.match(/<meta property="og:image:alt" content="([^"]*)"/)?.[1] ?? ''
+    if (alt !== undefined && unescape(alt) !== unescape(cardAlt)) bad.push(`${f}: the social card is not the post's illustration: ${unescape(cardAlt)}`)
+  }
   for (const [seen, value, what] of [[titles, title, 'title'], [descriptions, desc, 'description']]) {
     if (!value) continue
     if (seen.has(value)) bad.push(`${f}: the same ${what} as ${seen.get(value)}`)

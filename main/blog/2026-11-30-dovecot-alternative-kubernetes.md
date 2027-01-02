@@ -5,7 +5,7 @@ updated: 20 Dec 2026
 title: "Dovecot alternative: IMAP and JMAP on Kubernetes"
 link: /blog/2026-11-30-dovecot-alternative-kubernetes.html
 image: /blog/2026-11-30-dovecot-alternative-kubernetes.png
-imageAlt: "Card: Dovecot alternative: IMAP and JMAP on Kubernetes"
+imageAlt: "The YariloMail sun and the Kubernetes wheel share tea at one table: an open-source IMAP and JMAP mail server built to run on Kubernetes, as an alternative to Dovecot"
 description: "YariloMail as a Dovecot alternative on Kubernetes: one workload per component, a director ring, IMAP and JMAP, and a plain list of what is not covered yet."
 ---
 
